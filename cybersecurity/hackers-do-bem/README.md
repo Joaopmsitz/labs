@@ -23,11 +23,11 @@ This section records the skills practiced, procedures performed, results observe
 | Basic (*Básico*) | 64 hours | Completed |
 | Fundamental | 96 hours | Completed |
 | Specialization — Incident Response and Digital Forensics | 80 hours | Completed |
-| Technological Residency (*Residência Tecnológica*) | 6 months | Next Step |
+| Technological Residency (*Residência Tecnológica*) | 6 months | Awaiting openings |
 
 **Total completed training workload: 320 hours.**
 
-The four completed training stages account for 320 hours. The Technological Residency is listed separately because its workload is measured in months.
+The four completed training stages account for 320 hours. The Technological Residency has not started yet; I am awaiting the opening of positions. It is listed separately because its workload is measured in months.
 
 ## Training Tracks
 
@@ -77,7 +77,7 @@ Hackers do Bem is a Brazilian cybersecurity training initiative that provides le
 | [Hackers do Bem — RNP](https://www.rnp.br/programas-e-projetos/hackers-do-bem/) | Program overview published by the Rede Nacional de Ensino e Pesquisa (RNP). |
 | [Cybersecurity Portfolio](../README.md) | Main repository containing this and other documented cybersecurity learning activities. |
 
-This repository documents my personal learning experience and practical work. It is an independent portfolio and is not an official publication of the Hackers do Bem program.
+This section documents my personal learning experience and practical work. It is an independent portfolio and is not an official publication of the Hackers do Bem program.
 
 ---
 

@@ -2,7 +2,7 @@
 
 Hands-on cybersecurity portfolio focused on SOC investigations, Blue Team, defensive security, and digital forensics.
 
-This repository documents practical investigations, technical exercises, evidence analysis, and lessons learned.
+This section documents practical investigations, technical exercises, evidence analysis, and lessons learned.
 
 ## Start Here
 
@@ -11,12 +11,6 @@ This repository documents practical investigations, technical exercises, evidenc
 | [LetsDefend](letsdefend/) | SOC alert triage, investigations, and incident response |
 | [Hack The Box](hackthebox/) | Academy modules, SOC Analyst training, Sherlock investigations, and labs |
 | [Hackers do Bem](hackers-do-bem/) | Cybersecurity fundamentals, networking, cryptography, hardening, and DFIR |
-
-## Certifications
-
-- **Microsoft Certified: Security Operations Analyst Associate (SC-200)** - 2026
-- **Microsoft Certified: Security, Compliance, and Identity Fundamentals (SC-900)** - 2026
-- **AWS Certified Cloud Practitioner (CLF-C02)** - 2026
 
 ## Areas of Practice
 
@@ -31,9 +25,9 @@ This repository documents practical investigations, technical exercises, evidenc
 
 ## Related Repositories
 
-- [Cloud Labs](https://github.com/Joaopmsitz/labs/tree/main/cloud) - AWS, Azure, and Cloud Security.
-- [Home Cyber Environment](https://github.com/Joaopmsitz/home-cyber-environment) - Virtualized security lab, pfSense, Active Directory, Sysmon, and Wazuh.
-- [Networking Labs](https://github.com/Joaopmsitz/labs/tree/main/networking) - Cisco, CCNA, and networking practice.
+- [SOC Environments](https://github.com/Joaopmsitz/soc-environments) - On-premises and Azure SOC environments I designed, built, and operated.
+- [Cloud](../cloud/) - AWS, Azure, and Cloud Security practice.
+- [Networking](../networking/) - Cisco, CCNA, and networking practice.
 
 ## Responsible Use
 

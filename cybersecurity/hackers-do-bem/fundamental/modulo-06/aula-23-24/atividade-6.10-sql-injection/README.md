@@ -525,7 +525,7 @@ The activity highlighted how a single vulnerable parameter can expose database s
 
 The evidence for this activity corresponds to **Step 11**, in which the test credentials retrieved during the activity were used to authenticate to the vulnerable training environment.
 
-[View Evidence — Classes 23–24](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/fundamental/modulo-06/aula-23-24/evidencias.pdf)
+[View Evidence — Classes 23–24](../evidencias.pdf)
 
 ---
 

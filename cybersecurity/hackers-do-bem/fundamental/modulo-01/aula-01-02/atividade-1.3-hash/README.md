@@ -169,7 +169,7 @@ The visual evidence requested for the course is included in the PDF for Classes 
 
 The relevant screenshot shows the execution of the `md5sum` commands and the resulting hash values for the files used in the activity.
 
-[View Evidence — Classes 01–02](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/fundamental/modulo-01/aula-01-02/evidencias.pdf)
+[View Evidence — Classes 01–02](../evidencias.pdf)
 
 ---
 

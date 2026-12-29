@@ -298,7 +298,7 @@ The activity evidence is included in the PDF for Module 03, Classes 11–12.
 
 **Recorded screenshot:** Step 7 of the activity, as required by the laboratory instructions, showing the CNAME query performed with DIG.
 
-[View Evidence — Classes 11–12](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/fundamental/modulo-03/aula-11-12/evidencias.pdf)
+[View Evidence — Classes 11–12](../evidencias.pdf)
 
 ---
 

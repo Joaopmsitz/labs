@@ -222,7 +222,7 @@ The activity evidence is included in the PDF for Classes 05–06.
 
 The relevant screenshot documents the XSPY test, the contents of `teste.log`, and the recorded keyboard events.
 
-[View Evidence — Classes 05–06](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/fundamental/modulo-02/aula-05-06/evidencias.pdf)
+[View Evidence — Classes 05–06](../evidencias.pdf)
 
 ---
 

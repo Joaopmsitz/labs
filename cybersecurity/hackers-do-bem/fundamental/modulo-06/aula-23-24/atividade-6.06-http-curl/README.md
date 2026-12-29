@@ -301,7 +301,7 @@ rm output.html
 
 The evidence for this activity corresponds to Step 6, showing the Percent-Encoding URL in Firefox and the search results for `Olá, mundo!`.
 
-[View Evidence — Classes 23–24](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/fundamental/modulo-06/aula-23-24/evidencias.pdf)
+[View Evidence — Classes 23–24](../evidencias.pdf)
 
 ---
 

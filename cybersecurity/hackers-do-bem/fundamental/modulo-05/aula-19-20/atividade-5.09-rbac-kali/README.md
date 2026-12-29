@@ -456,7 +456,7 @@ The evidence for this activity corresponds to Step 9, after executing the follow
 chmod 770 texto.txt
 ```
 
-[View Evidence — Classes 19–20](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/fundamental/modulo-05/aula-19-20/evidencias.pdf)
+[View Evidence — Classes 19–20](../evidencias.pdf)
 
 ---
 

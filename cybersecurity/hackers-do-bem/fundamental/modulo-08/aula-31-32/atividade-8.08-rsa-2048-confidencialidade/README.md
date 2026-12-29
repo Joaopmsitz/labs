@@ -159,7 +159,7 @@ arquivo_criptografado  chave_privada.pem  chave_publica.pem  mensagem_recuperada
 
 Evidence for this activity is included in the PDF for Module 8, Classes 31–32.
 
-[View Evidence — Classes 31–32](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/fundamental/modulo-08/aula-31-32/evidencias.pdf)
+[View Evidence — Classes 31–32](../evidencias.pdf)
 
 ## 7. Verifying the Recovered Message
 

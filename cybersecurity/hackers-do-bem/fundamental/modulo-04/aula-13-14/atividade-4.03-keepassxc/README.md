@@ -211,7 +211,7 @@ The activity evidence is included in the PDF for Module 04, Classes 13–14.
 
 **Recorded screenshot:** Step 10 of the activity, as required by the laboratory instructions, showing the test credential stored in KeePassXC.
 
-[View Evidence — Classes 13–14](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/fundamental/modulo-04/aula-13-14/evidencias.pdf)
+[View Evidence — Classes 13–14](../evidencias.pdf)
 
 ---
 

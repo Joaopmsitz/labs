@@ -130,7 +130,7 @@ Required caption before the screenshot:
 
 Evidence for this activity is included in the PDF for Module 9, Classes 35–36.
 
-[View Evidence — Classes 35–36](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/fundamental/modulo-09/aula-35-36/evidencias.pdf)
+[View Evidence — Classes 35–36](../evidencias.pdf)
 
 ## Activity Workflow
 

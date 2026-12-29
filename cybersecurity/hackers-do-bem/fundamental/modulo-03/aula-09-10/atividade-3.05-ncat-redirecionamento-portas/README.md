@@ -272,7 +272,7 @@ The activity evidence is included in the PDF for Module 03, Classes 09–10.
 
 **Recorded screenshot:** Step 9 of the activity, as required by the laboratory instructions.
 
-[View Evidence — Classes 09–10](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/fundamental/modulo-03/aula-09-10/evidencias.pdf)
+[View Evidence — Classes 09–10](../evidencias.pdf)
 
 ---
 

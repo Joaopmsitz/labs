@@ -369,7 +369,7 @@ The activity evidence is included in the PDF for Module 04, Classes 13–14.
 
 **Recorded screenshot:** Step 7 of the activity, as required by the laboratory instructions, documenting authentication validation after the password change and restoration.
 
-[View Evidence — Classes 13–14](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/fundamental/modulo-04/aula-13-14/evidencias.pdf)
+[View Evidence — Classes 13–14](../evidencias.pdf)
 
 ---
 

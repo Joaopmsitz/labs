@@ -214,7 +214,7 @@ The activity was documented in the PDF containing the evidence for Classes 01–
 
 The evidence shows the execution of the ROT13 commands and the Caesar cipher program, including the transformation and recovery of the message.
 
-[View Evidence — Classes 01–02](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/fundamental/modulo-01/aula-01-02/evidencias.pdf)
+[View Evidence — Classes 01–02](../evidencias.pdf)
 
 ---
 

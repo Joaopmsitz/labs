@@ -188,7 +188,7 @@ ls
 arquivo_criptografado  My_shoe2.jpg
 ```
 
-[View Evidence — Classes 29–30](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/fundamental/modulo-08/aula-29-30/evidencias.pdf)
+[View Evidence — Classes 29–30](../evidencias.pdf)
 
 ---
 

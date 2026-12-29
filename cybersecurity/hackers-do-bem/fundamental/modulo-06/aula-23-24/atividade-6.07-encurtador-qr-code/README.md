@@ -300,7 +300,7 @@ The image viewer, Thunar, and the terminal were then closed.
 
 The evidence for this activity corresponds to Step 5, showing the generated QR code in the Documents directory.
 
-[View Evidence — Classes 23–24](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/fundamental/modulo-06/aula-23-24/evidencias.pdf)
+[View Evidence — Classes 23–24](../evidencias.pdf)
 
 ---
 

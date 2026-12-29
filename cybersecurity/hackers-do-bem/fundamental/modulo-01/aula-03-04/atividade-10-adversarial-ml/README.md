@@ -139,7 +139,7 @@ The activity evidence is included in the PDF for Classes 03–04.
 
 The relevant screenshots document the original image classification and the classification produced after generating the adversarial example.
 
-[View Evidence — Classes 03–04](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/fundamental/modulo-01/aula-03-04/evidencias.pdf)
+[View Evidence — Classes 03–04](../evidencias.pdf)
 
 ---
 

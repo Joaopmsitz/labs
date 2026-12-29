@@ -28,8 +28,8 @@ This module covers practical activities involving Windows Server security, Linux
 
 Evidence files are organized by class. Each PDF consolidates the screenshots and supporting material required for the corresponding practical activities.
 
-- [View Evidence — Class 37–38](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/fundamental/modulo-10/aula-37-38/evidencias.pdf)
-- [View Evidence — Class 39–40](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/fundamental/modulo-10/aula-39-40/evidencias.pdf)
+- [View Evidence — Class 37–38](aula-37-38/evidencias.pdf)
+- [View Evidence — Class 39–40](aula-39-40/evidencias.pdf)
 
 ---
 

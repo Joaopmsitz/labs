@@ -390,7 +390,7 @@ The activity evidence is included in the PDF for Module 03, Classes 11–12.
 
 **Recorded screenshot:** Step 10 of the activity, showing the access attempt recorded by the honeypot in the Kali Linux terminal.
 
-[View Evidence — Classes 11–12](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/fundamental/modulo-03/aula-11-12/evidencias.pdf)
+[View Evidence — Classes 11–12](../evidencias.pdf)
 
 ---
 

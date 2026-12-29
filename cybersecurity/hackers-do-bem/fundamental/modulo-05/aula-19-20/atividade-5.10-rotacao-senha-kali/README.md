@@ -273,7 +273,7 @@ PASS_MIN_DAYS   90
 PASS_WARN_AGE   10
 ```
 
-[View Evidence — Classes 19–20](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/fundamental/modulo-05/aula-19-20/evidencias.pdf)
+[View Evidence — Classes 19–20](../evidencias.pdf)
 
 ---
 

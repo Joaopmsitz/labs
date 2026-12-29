@@ -294,7 +294,7 @@ The activity evidence is included in the PDF for Module 03, Classes 11–12.
 
 **Recorded screenshot:** Step 5 of the activity, as required by the laboratory instructions, showing the TXT record query performed with NSLookup.
 
-[View Evidence — Classes 11–12](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/fundamental/modulo-03/aula-11-12/evidencias.pdf)
+[View Evidence — Classes 11–12](../evidencias.pdf)
 
 ---
 

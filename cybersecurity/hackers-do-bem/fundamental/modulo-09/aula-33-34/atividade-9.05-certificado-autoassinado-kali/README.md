@@ -126,7 +126,7 @@ certificate.crt  private.key  request.csr
 
 > Screenshot for Activity 9.5: the self-signed digital certificate was successfully created, showing the `certificate.crt`, `private.key`, and `request.csr` files.
 
-[View Evidence — Classes 33–34](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/fundamental/modulo-09/aula-33-34/evidencias.pdf)
+[View Evidence — Classes 33–34](../evidencias.pdf)
 
 ---
 

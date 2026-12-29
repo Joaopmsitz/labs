@@ -126,7 +126,7 @@ The activity evidence is included in the PDF for Module 04, Classes 15–16.
 
 **Recorded screenshot:** Step 5 — running `usbview` and viewing its interface in the laboratory environment.
 
-[View Evidence — Classes 15–16](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/fundamental/modulo-04/aula-15-16/evidencias.pdf)
+[View Evidence — Classes 15–16](../evidencias.pdf)
 
 ---
 

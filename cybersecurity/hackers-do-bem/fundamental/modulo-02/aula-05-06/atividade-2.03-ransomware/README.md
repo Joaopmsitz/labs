@@ -368,7 +368,7 @@ The activity evidence is included in the PDF for Classes 05–06.
 
 The relevant screenshots document the tool's banner, help output, ransomware family listing, generation message, filesystem listing, and subsequent artifact inspection.
 
-[View Evidence — Classes 05–06](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/fundamental/modulo-02/aula-05-06/evidencias.pdf)
+[View Evidence — Classes 05–06](../evidencias.pdf)
 
 ---
 

@@ -164,7 +164,7 @@ The screenshot should clearly show the structure of the exported certificate.
 
 Evidence for this activity is included in the PDF for Module 9, Classes 33–34.
 
-[View Evidence — Classes 33–34](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/fundamental/modulo-09/aula-33-34/evidencias.pdf)
+[View Evidence — Classes 33–34](../evidencias.pdf)
 
 ## Concepts Applied
 

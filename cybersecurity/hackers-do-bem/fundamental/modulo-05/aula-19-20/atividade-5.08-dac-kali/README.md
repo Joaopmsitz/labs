@@ -274,7 +274,7 @@ The group and other users continued to have read-only access.
 
 The evidence for this activity corresponds to Step 7, after executing `chmod` and verifying the updated permissions using `ls -l`.
 
-[View Evidence — Classes 19–20](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/fundamental/modulo-05/aula-19-20/evidencias.pdf)
+[View Evidence — Classes 19–20](../evidencias.pdf)
 
 ---
 

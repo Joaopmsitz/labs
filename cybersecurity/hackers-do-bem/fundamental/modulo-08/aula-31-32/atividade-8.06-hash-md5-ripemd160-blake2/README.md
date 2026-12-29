@@ -148,7 +148,7 @@ The evidence requested for this activity corresponds to **step 7**, in which the
 a7158864d19a20e26c1bf13b1a802b73614932d52cea5282e8b0bbc6b6520f322510b1e747a1514429b42a405dc8403c845382859a2b59e34784c736effc3c98  mensagem.txt
 ```
 
-[View Evidence — Classes 31–32](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/fundamental/modulo-08/aula-31-32/evidencias.pdf)
+[View Evidence — Classes 31–32](../evidencias.pdf)
 
 ---
 

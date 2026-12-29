@@ -68,7 +68,7 @@ Refer to each activity README for its specific operating system, software config
 
 The practical activities are documented in a single PDF for the Classes 03–04 group.
 
-[View Class Evidence PDF](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/fundamental/modulo-01/aula-03-04/evidencias.pdf)
+[View Class Evidence PDF](evidencias.pdf)
 
 The evidence file consolidates the supporting material for the five activities.
 

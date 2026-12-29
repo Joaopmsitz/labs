@@ -301,7 +301,7 @@ No malware was executed during the activity.
 
 The evidence for this activity corresponds to **Step 6**, documenting the identification of the attack type associated with `CVE-2017-12099`.
 
-[View Evidence — Classes 21–22](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/fundamental/modulo-06/aula-21-22/evidencias.pdf)
+[View Evidence — Classes 21–22](../evidencias.pdf)
 
 ---
 

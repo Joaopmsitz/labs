@@ -205,7 +205,7 @@ Evidence for this activity is included in the PDF for Module 7, Classes 27–28.
 
 - [NIST SP 800-88 Rev. 2 — Guidelines for Media Sanitization](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-88r2.pdf)
 
-[View Evidence — Classes 27–28](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/fundamental/modulo-07/aula-27-28/evidencias.pdf)
+[View Evidence — Classes 27–28](../evidencias.pdf)
 
 ---
 

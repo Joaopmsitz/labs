@@ -133,7 +133,7 @@ The evidence for this activity corresponds to **step 5**, which calculates the 5
 07ad8830012228703f01d1961a759c907214a617c2c42fade253af6bf42bf4500a54038f1fb960165e6cb4985fed141ed90b949f7915d2379c7a67d5484930f1 *mensagem.txt
 ```
 
-[View Evidence — Classes 31–32](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/fundamental/modulo-08/aula-31-32/evidencias.pdf)
+[View Evidence — Classes 31–32](../evidencias.pdf)
 
 ---
 

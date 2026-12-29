@@ -174,7 +174,7 @@ The activity evidence is included in the PDF for Classes 03–04.
 
 The relevant screenshot documents the WHOIS query for `itapaje.ce.gov.br` and the registration information returned by the service.
 
-[View Evidence — Classes 03–04](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/fundamental/modulo-01/aula-03-04/evidencias.pdf)
+[View Evidence — Classes 03–04](../evidencias.pdf)
 
 ---
 

@@ -452,7 +452,7 @@ The activity evidence is included in the PDF for Module 03, Classes 11–12.
 
 **Recorded screenshot:** The final step using `netstat -anptu`, as specified in the laboratory instructions.
 
-[View Evidence — Classes 11–12](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/fundamental/modulo-03/aula-11-12/evidencias.pdf)
+[View Evidence — Classes 11–12](../evidencias.pdf)
 
 ---
 

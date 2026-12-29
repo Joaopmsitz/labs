@@ -146,7 +146,7 @@ ls
 arquivo_criptografado  Hyla_japonica_sep01.jpg
 ```
 
-[View Evidence — Classes 29–30](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/fundamental/modulo-08/aula-29-30/evidencias.pdf)
+[View Evidence — Classes 29–30](../evidencias.pdf)
 
 ---
 
@@ -198,7 +198,7 @@ Additionally, the command used in the lab generates a warning about legacy key d
 
 ---
 
-[View Evidence — Classes 29–30](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/fundamental/modulo-08/aula-29-30/evidencias.pdf)
+[View Evidence — Classes 29–30](../evidencias.pdf)
 
 ---
 

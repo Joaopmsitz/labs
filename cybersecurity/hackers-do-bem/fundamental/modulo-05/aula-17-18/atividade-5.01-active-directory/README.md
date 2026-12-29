@@ -203,7 +203,7 @@ The activity evidence is included in the PDF for Module 05, Classes 17–18.
 
 **Recorded screenshot:** Step 9 — the installation wizard's **Confirmation** screen, before the server roles were installed.
 
-[View Evidence — Classes 17–18](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/fundamental/modulo-05/aula-17-18/evidencias.pdf)
+[View Evidence — Classes 17–18](../evidencias.pdf)
 
 ---
 

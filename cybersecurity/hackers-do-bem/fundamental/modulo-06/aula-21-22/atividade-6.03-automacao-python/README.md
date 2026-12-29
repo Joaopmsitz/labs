@@ -391,7 +391,7 @@ The activity evidence corresponds to Step 8 and includes the report output gener
 dados_linux.py  relatorio_linux.txt
 ```
 
-[View Evidence — Classes 21–22](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/fundamental/modulo-06/aula-21-22/evidencias.pdf)
+[View Evidence — Classes 21–22](../evidencias.pdf)
 
 ---
 

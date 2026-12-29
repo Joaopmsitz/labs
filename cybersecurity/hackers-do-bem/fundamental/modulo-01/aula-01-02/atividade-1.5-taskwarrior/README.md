@@ -152,7 +152,7 @@ The following operations were performed:
 
 The activity evidence is included in the PDF for Classes 01–02.
 
-[View Evidence — Classes 01–02](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/fundamental/modulo-01/aula-01-02/evidencias.pdf)
+[View Evidence — Classes 01–02](../evidencias.pdf)
 
 ---
 

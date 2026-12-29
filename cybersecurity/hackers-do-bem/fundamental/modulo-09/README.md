@@ -28,8 +28,8 @@
 
 Evidence files are organized by class. Each PDF consolidates the screenshots and supporting material required for the corresponding practical activities.
 
-- [View Evidence — Class 33–34](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/fundamental/modulo-09/aula-33-34/evidencias.pdf)
-- [View Evidence — Class 35–36](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/fundamental/modulo-09/aula-35-36/evidencias.pdf)
+- [View Evidence — Class 33–34](aula-33-34/evidencias.pdf)
+- [View Evidence — Class 35–36](aula-35-36/evidencias.pdf)
 
 ---
 

@@ -255,7 +255,7 @@ After installation, Apache NetBeans was opened and explored, confirming that the
 
 The evidence for this activity corresponds to Step 7, showing Apache NetBeans open after installation and displaying the IDE interface.
 
-[View Evidence — Classes 21–22](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/fundamental/modulo-06/aula-21-22/evidencias.pdf)
+[View Evidence — Classes 21–22](../evidencias.pdf)
 
 ---
 

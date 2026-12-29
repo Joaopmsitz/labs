@@ -353,7 +353,7 @@ The activity evidence is included in the PDF for Module 05, Classes 17–18.
 
 **Recorded screenshot:** Step 12 — executing `gpupdate /force` and confirming the computer and user policy update results.
 
-[View Evidence — Classes 17–18](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/fundamental/modulo-05/aula-17-18/evidencias.pdf)
+[View Evidence — Classes 17–18](../evidencias.pdf)
 
 ---
 

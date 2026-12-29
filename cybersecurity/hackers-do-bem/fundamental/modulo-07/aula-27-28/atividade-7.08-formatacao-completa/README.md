@@ -205,7 +205,7 @@ The evidence requested for this activity corresponds to step 7, documenting the 
 
 Evidence for this activity is included in the PDF for Module 7, Classes 27–28.
 
-[View Evidence — Classes 27–28](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/fundamental/modulo-07/aula-27-28/evidencias.pdf)
+[View Evidence — Classes 27–28](../evidencias.pdf)
 
 ---
 

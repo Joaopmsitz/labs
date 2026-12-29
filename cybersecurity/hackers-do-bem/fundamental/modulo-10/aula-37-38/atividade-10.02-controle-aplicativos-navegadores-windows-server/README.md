@@ -156,7 +156,7 @@ Caption to include before the screenshot:
 
 > Screenshot of Activity 10.02: the **Exploit protection settings** screen, on the **System settings** tab, showing the settings designed to mitigate exploitation techniques in Windows Server 2022.
 
-[View Evidence — Classes 37–38](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/fundamental/modulo-10/aula-37-38/evidencias.pdf)
+[View Evidence — Classes 37–38](../evidencias.pdf)
 
 ## 11. Closing the Activity
 

@@ -142,7 +142,7 @@ This step provided a visual check that OneDrive was configured on Windows Server
 
 Evidence for this activity is included in the PDF for Module 7, Classes 25–26.
 
-[View Evidence — Classes 25–26](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/fundamental/modulo-07/aula-25-26/evidencias.pdf)
+[View Evidence — Classes 25–26](../evidencias.pdf)
 
 ---
 

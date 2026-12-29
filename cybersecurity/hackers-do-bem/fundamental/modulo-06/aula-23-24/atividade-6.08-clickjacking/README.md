@@ -293,7 +293,7 @@ The RDP session was ended, and the virtual machine used in the laboratory was sh
 
 The activity evidence corresponds to Step 9, showing the **This Frame → Show Only This Frame** option used to display the frame content separately.
 
-[View Evidence — Classes 23–24](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/fundamental/modulo-06/aula-23-24/evidencias.pdf)
+[View Evidence — Classes 23–24](../evidencias.pdf)
 
 ---
 

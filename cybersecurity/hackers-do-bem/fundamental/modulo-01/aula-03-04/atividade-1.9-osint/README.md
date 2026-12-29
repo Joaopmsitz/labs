@@ -228,7 +228,7 @@ The activity evidence is included in the PDF for Classes 03–04.
 
 The screenshots document the Maltego graph and the results produced by the Transforms used during the investigation.
 
-[View Evidence — Classes 03–04](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/fundamental/modulo-01/aula-03-04/evidencias.pdf)
+[View Evidence — Classes 03–04](../evidencias.pdf)
 
 ---
 

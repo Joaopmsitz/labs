@@ -146,7 +146,7 @@ ls
 arquivo_criptografado  CRS-20_Dragon–Enhanced.jpg
 ```
 
-[View Evidence — Classes 29–30](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/fundamental/modulo-08/aula-29-30/evidencias.pdf)
+[View Evidence — Classes 29–30](../evidencias.pdf)
 
 ---
 
@@ -200,7 +200,7 @@ As in the previous activities, OpenSSL displayed a warning about legacy key deri
 
 ---
 
-[View Evidence — Classes 29–30](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/fundamental/modulo-08/aula-29-30/evidencias.pdf)
+[View Evidence — Classes 29–30](../evidencias.pdf)
 
 ---
 

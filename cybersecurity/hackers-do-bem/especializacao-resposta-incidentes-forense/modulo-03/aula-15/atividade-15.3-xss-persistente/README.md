@@ -468,7 +468,7 @@ The database password and session tokens should not be exposed in additional pub
 
 Verify that the final PDF contains the correct Activity 15.3 evidence.
 
-[View Class Evidence PDF](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/especializacao-resposta-incidentes-forense/modulo-03/aula-15/evidences.pdf)
+[View Class Evidence PDF](../evidences.pdf)
 
 ## References
 

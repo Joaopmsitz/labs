@@ -72,7 +72,7 @@ The investigation is documented in the following files:
 |---|---|
 | [CTI Operational Report](./cti-operational-report.md) | Network findings, IoCs, incident assessment, and response recommendations |
 | [Forensic Expert Report](./forensic-expert-report.md) | Disk image examination, system identity, software artifacts, deleted files, and timeline |
-| [Evidence PDF](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/especializacao-resposta-incidentes-forense/estudo-de-caso-crime-financeiro/evidences.pdf) | Consolidated screenshots and supporting evidence |
+| [Evidence PDF](evidences.pdf) | Consolidated screenshots and supporting evidence |
 
 ## 4. Principal Findings
 

@@ -46,7 +46,7 @@ The practical activities introduce AVML, FTK Imager, Volatility 3, tcpdump, and 
 
 The consolidated PDF contains the screenshots required by the practical activities in this class.
 
-[View Evidence — Class 10](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/especializacao-resposta-incidentes-forense/modulo-02/aula-10/evidences.pdf)
+[View Evidence — Class 10](evidences.pdf)
 
 ## Technical Notes
 

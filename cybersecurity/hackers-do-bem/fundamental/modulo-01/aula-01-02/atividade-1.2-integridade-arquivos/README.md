@@ -177,7 +177,7 @@ The visual evidence requested for the course is included in the PDF for Classes 
 
 The relevant screenshot shows the `cmp` command comparing `Imagem1.png` with `Imagem2.png`, demonstrating the detected difference between the files.
 
-[View Evidence — Classes 01–02](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/fundamental/modulo-01/aula-01-02/evidencias.pdf)
+[View Evidence — Classes 01–02](../evidencias.pdf)
 
 ---
 

@@ -211,7 +211,7 @@ The retrieved events demonstrate that Splunk can display account creation, passw
 
 ## 11. Evidence
 
-[View Universal Class Evidence PDF](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/especializacao-resposta-incidentes-forense/modulo-01/aula-02/evidences.pdf)
+[View Universal Class Evidence PDF](../evidences.pdf)
 
 The screenshot documents the authentication search and the generated events.
 

@@ -118,7 +118,7 @@ Configure the terminal prompt as required by the course before capturing the ter
 export PS1="$(echo "\d \t $PS1"|sed -e 's/\\\u/meunome/g')"
 ```
 
-- [View consolidated evidence](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/especializacao-resposta-incidentes-forense/modulo-02/aula-07/evidences.pdf)
+- [View consolidated evidence](../evidences.pdf)
 
 ## Technical Notes
 

@@ -327,7 +327,7 @@ The terminal should display the personalized prompt and the output confirming fi
 
 The screenshot should be legible and show both the extraction operation and the resulting JPEG directory listing.
 
-[View Class Evidence PDF](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/especializacao-resposta-incidentes-forense/modulo-03/aula-14/evidences.pdf)
+[View Class Evidence PDF](../evidences.pdf)
 
 The required screenshot for Activity 14.1 is on page 1 of the consolidated PDF.
 

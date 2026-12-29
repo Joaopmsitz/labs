@@ -170,7 +170,7 @@ The mounted image exposes recovered directory entries, including the `aircrafts`
 
 The screenshot must show the terminal under the personalized prompt and the `cat resultado.txt` output, demonstrating the detected filesystem offsets, including sector `2048` and Ext2 filesystem information.
 
-- [View consolidated evidence](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/especializacao-resposta-incidentes-forense/modulo-02/aula-09/evidences.pdf)
+- [View consolidated evidence](../evidences.pdf)
 
 ## Technical Notes
 

@@ -108,7 +108,7 @@ export PS1="$(echo "\d \t $PS1"|sed -e 's/\\\u/meunome/g')"
 
 Replace `meunome` with the required student alias.
 
-- [View consolidated evidence](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/especializacao-resposta-incidentes-forense/modulo-02/aula-08/evidences.pdf)
+- [View consolidated evidence](../evidences.pdf)
 
 ## Technical Notes
 

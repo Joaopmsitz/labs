@@ -89,7 +89,7 @@ Zeek log events are searchable in Splunk Enterprise, including data collected fr
 
 The required screenshot for this activity is included in the consolidated class-level evidence document:
 
-- [View evidences.pdf](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/especializacao-resposta-incidentes-forense/modulo-02/aula-06/evidences.pdf)
+- [View evidences.pdf](../evidences.pdf)
 
 ## Technical Notes
 

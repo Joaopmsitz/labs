@@ -73,7 +73,7 @@ A single PDF contains the screenshots required for all five practical activities
 | 7.4 | Step 3 | `zeek-cut` output showing source and destination addresses and traffic volume fields. | 4 |
 | 7.5 | Step 6 | `icedid_csv` displaying suspicious persistent connections from `10.1.18.101` to the C2 domain. | 5 |
 
-- [View consolidated evidence - evidences.pdf](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/especializacao-resposta-incidentes-forense/modulo-02/aula-07/evidences.pdf)
+- [View consolidated evidence - evidences.pdf](evidences.pdf)
 
 The PDF is stored at the class level and consolidates the five required screenshots.
 

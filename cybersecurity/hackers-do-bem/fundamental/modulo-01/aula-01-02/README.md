@@ -71,7 +71,7 @@ Individual activity READMEs contain the specific commands, application settings,
 
 The practical activities are documented in a single PDF for the Classes 01–02 group.
 
-[View Class Evidence PDF](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/fundamental/modulo-01/aula-01-02/evidencias.pdf)
+[View Class Evidence PDF](evidencias.pdf)
 
 The evidence file consolidates the supporting screenshots for the five activities.
 

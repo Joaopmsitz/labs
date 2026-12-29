@@ -500,7 +500,7 @@ wordpad.exe wordpad.exe:pagamento.txt:$DATA
 
 The screenshot should allow the examiner to confirm that the data associated with the stream was accessed through the supplied application.
 
-[View Universal Class Evidence PDF](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/especializacao-resposta-incidentes-forense/modulo-03/aula-12/evidences.pdf)
+[View Universal Class Evidence PDF](../evidences.pdf)
 
 The required screenshot for Activity 12.5 is on page 5 of the consolidated PDF.
 

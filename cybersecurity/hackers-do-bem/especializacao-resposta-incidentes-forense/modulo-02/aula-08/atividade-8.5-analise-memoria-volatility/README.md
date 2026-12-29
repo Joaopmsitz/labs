@@ -63,7 +63,7 @@ The detailed screenshot specification for this class requests the Volatility 3 `
 
 Note: the course text also identifies the initial directory listing of `wcry.raw` as Step 2. The screenshot description supplied for this documentation specifies the `windows.info` result; follow the exact capture instruction provided by the course when assembling the final PDF.
 
-- [View consolidated evidence](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/especializacao-resposta-incidentes-forense/modulo-02/aula-08/evidences.pdf)
+- [View consolidated evidence](../evidences.pdf)
 
 ## Technical Notes
 

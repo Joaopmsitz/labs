@@ -544,7 +544,7 @@ The output should display file paths associated with the user profile.
 
 The screenshot must show the personalized terminal prompt and the relevant memory scan results.
 
-[View Universal Class Evidence PDF](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/especializacao-resposta-incidentes-forense/modulo-03/aula-13/evidences.pdf)
+[View Universal Class Evidence PDF](../evidences.pdf)
 
 The required screenshot for Activity 13.3 is on page 3 of the consolidated PDF.
 

@@ -202,7 +202,7 @@ The configuration was documented, but successful alert triggering is not claimed
 
 ## 11. Evidence
 
-[View Universal Class Evidence PDF](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/especializacao-resposta-incidentes-forense/modulo-01/aula-02/evidences.pdf)
+[View Universal Class Evidence PDF](../evidences.pdf)
 
 The evidence document includes the alert configuration and its recorded state.
 

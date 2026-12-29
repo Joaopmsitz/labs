@@ -294,7 +294,7 @@ The screenshot should preserve the output used to identify the available network
 
 The actual interface names, IP addresses, MAC addresses, and interface states should be read from the original evidence image.
 
-[View Universal Class Evidence PDF](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/especializacao-resposta-incidentes-forense/modulo-02/aula-10/evidences.pdf)
+[View Universal Class Evidence PDF](../evidences.pdf)
 
 The PDF consolidates the screenshots submitted for the practical activities in Class 10.
 

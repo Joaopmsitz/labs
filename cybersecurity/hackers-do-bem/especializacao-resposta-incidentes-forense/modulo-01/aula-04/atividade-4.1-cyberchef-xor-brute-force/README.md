@@ -75,4 +75,4 @@ The CyberChef recipe successfully identified the candidate key and recovered:
 
 ## Evidence
 
-[View Universal Class Evidence PDF — Page 1](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/especializacao-resposta-incidentes-forense/modulo-01/aula-04/evidences.pdf)
+[View Universal Class Evidence PDF — Page 1](../evidences.pdf)

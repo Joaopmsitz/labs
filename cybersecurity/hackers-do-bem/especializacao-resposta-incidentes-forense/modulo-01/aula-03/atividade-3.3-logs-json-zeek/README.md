@@ -271,7 +271,7 @@ JSON logs are useful for integration and programmatic analysis, although their f
 
 ## 10. Evidence
 
-[View Universal Class Evidence PDF](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/especializacao-resposta-incidentes-forense/modulo-01/aula-03/evidences.pdf)
+[View Universal Class Evidence PDF](../evidences.pdf)
 
 Required screenshot: Step 5, showing the generated files in `/opt/zeek/logs/current/` or a JSON-formatted connection log.
 

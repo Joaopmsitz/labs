@@ -519,7 +519,7 @@ The relevant request records should be visible, including the source IP and SQL-
 
 Verify that the final evidence PDF contains the screenshot required by the course instructions.
 
-[View Class Evidence PDF](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/especializacao-resposta-incidentes-forense/modulo-03/aula-15/evidences.pdf)
+[View Class Evidence PDF](../evidences.pdf)
 
 ## References
 

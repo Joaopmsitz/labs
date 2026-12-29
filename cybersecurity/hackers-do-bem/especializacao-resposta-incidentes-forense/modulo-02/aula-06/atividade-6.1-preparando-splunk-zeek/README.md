@@ -47,7 +47,7 @@ A dedicated Splunk index named `zeek` is available to receive Zeek network monit
 
 The required screenshot for this activity is included in the consolidated class-level evidence document:
 
-- [View evidences.pdf](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/especializacao-resposta-incidentes-forense/modulo-02/aula-06/evidences.pdf)
+- [View evidences.pdf](../evidences.pdf)
 
 ## Technical Notes
 

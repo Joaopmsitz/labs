@@ -80,7 +80,7 @@ A single PDF contains the screenshots required for all five practical activities
 | 8.4 | Step 2 | Hybrid Analysis public report showing the selected sandbox environment and the analysis results for `testpdf.pdf`. | 4 |
 | 8.5 | Step 2 | Volatility 3 `windows.info` output identifying the operating system in `wcry.raw`. | 5 |
 
-- [View consolidated evidence - evidences.pdf](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/especializacao-resposta-incidentes-forense/modulo-02/aula-08/evidences.pdf)
+- [View consolidated evidence - evidences.pdf](evidences.pdf)
 
 The PDF is stored at the class level and consolidates the five required screenshots.
 

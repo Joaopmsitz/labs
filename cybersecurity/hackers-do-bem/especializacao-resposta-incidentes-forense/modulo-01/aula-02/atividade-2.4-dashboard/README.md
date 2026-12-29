@@ -176,7 +176,7 @@ The available records demonstrate that the dashboard was able to present authent
 
 ## 10. Evidence
 
-[View Universal Class Evidence PDF](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/especializacao-resposta-incidentes-forense/modulo-01/aula-02/evidences.pdf)
+[View Universal Class Evidence PDF](../evidences.pdf)
 
 The evidence document includes the monitoring dashboard and the displayed account-management records.
 

@@ -269,7 +269,7 @@ This type of communication provides a basic foundation for understanding exposed
 
 ## 9. Evidence
 
-[View Universal Class Evidence PDF](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/especializacao-resposta-incidentes-forense/modulo-01/aula-01/evidences.pdf)
+[View Universal Class Evidence PDF](../evidences.pdf)
 
 The required evidence corresponds to Step 7, showing the server terminal and the accepted client connection.
 

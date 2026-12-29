@@ -287,7 +287,7 @@ The screenshot should show:
 - The recovered file `festa.txt`.
 - The contents of the recovered text file.
 
-[View Universal Class Evidence PDF](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/especializacao-resposta-incidentes-forense/modulo-03/aula-11/evidences.pdf)
+[View Universal Class Evidence PDF](../evidences.pdf)
 
 The required screenshot for Activity 11.5 is on page 5 of the consolidated PDF.
 

@@ -56,11 +56,11 @@ This module covers practical cybersecurity activities involving threat reconnais
 
 Evidence files are organized by class. Each PDF consolidates the screenshots and supporting material required for the corresponding practical activities.
 
-- [View Evidence — Class 01](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/especializacao-resposta-incidentes-forense/modulo-01/aula-01/evidences.pdf)
-- [View Evidence — Class 02](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/especializacao-resposta-incidentes-forense/modulo-01/aula-02/evidences.pdf)
-- [View Evidence — Class 03](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/especializacao-resposta-incidentes-forense/modulo-01/aula-03/evidences.pdf)
-- [View Evidence — Class 04](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/especializacao-resposta-incidentes-forense/modulo-01/aula-04/evidences.pdf)
-- [View Evidence — Class 05](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/especializacao-resposta-incidentes-forense/modulo-01/aula-05/evidences.pdf)
+- [View Evidence — Class 01](aula-01/evidences.pdf)
+- [View Evidence — Class 02](aula-02/evidences.pdf)
+- [View Evidence — Class 03](aula-03/evidences.pdf)
+- [View Evidence — Class 04](aula-04/evidences.pdf)
+- [View Evidence — Class 05](aula-05/evidences.pdf)
 
 ---
 

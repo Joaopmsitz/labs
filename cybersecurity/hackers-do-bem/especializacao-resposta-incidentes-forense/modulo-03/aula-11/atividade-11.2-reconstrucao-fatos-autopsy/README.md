@@ -245,7 +245,7 @@ The screenshot should show the Autopsy examination of the recovered `lucros.xls`
 
 The evidence should support the reconstruction of the fraudulent transfers and the identification of beneficiary accounts.
 
-[View Universal Class Evidence PDF](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/especializacao-resposta-incidentes-forense/modulo-03/aula-11/evidences.pdf)
+[View Universal Class Evidence PDF](../evidences.pdf)
 
 The required screenshot for Activity 11.2 is on page 2 of the consolidated PDF.
 

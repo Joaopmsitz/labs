@@ -197,7 +197,7 @@ The actual generated `dmitry.txt` contents were not included in the written acti
 
 ## 8. Evidence
 
-[View Universal Class Evidence PDF](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/especializacao-resposta-incidentes-forense/modulo-01/aula-01/evidences.pdf)
+[View Universal Class Evidence PDF](../evidences.pdf)
 
 Required screenshot: Step 3, showing the `dmitry.txt` output.
 

@@ -230,7 +230,7 @@ The screenshot should make it possible to identify that the images were reconstr
 captura_rede.pcap
 ```
 
-[View Class Evidence PDF](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/especializacao-resposta-incidentes-forense/modulo-03/aula-14/evidences.pdf)
+[View Class Evidence PDF](../evidences.pdf)
 
 The required screenshot for Activity 14.2 is on page 2 of the consolidated PDF.
 

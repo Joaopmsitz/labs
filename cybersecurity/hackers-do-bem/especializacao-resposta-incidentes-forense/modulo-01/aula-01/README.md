@@ -61,7 +61,7 @@ All activities were performed in the `forenseLinux` virtual machine, accessed th
 
 The original practical assignment consolidates the required evidence into a single PDF document.
 
-[View Universal Class Evidence PDF](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/especializacao-resposta-incidentes-forense/modulo-01/aula-01/evidences.pdf)
+[View Universal Class Evidence PDF](evidences.pdf)
 
 | Activity | Required Screenshot |
 |---|---|

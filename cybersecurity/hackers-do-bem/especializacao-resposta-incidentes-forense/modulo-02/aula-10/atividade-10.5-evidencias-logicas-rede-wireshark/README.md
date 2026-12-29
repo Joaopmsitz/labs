@@ -251,7 +251,7 @@ The exported files provide additional artifacts for forensic analysis and can he
 
 The class evidence PDF consolidates the screenshots submitted for the practical activities.
 
-[View Universal Class Evidence PDF](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/especializacao-resposta-incidentes-forense/modulo-02/aula-10/evidences.pdf)
+[View Universal Class Evidence PDF](../evidences.pdf)
 
 The exact page number for this activity is not specified in the activity notes available for this documentation.
 

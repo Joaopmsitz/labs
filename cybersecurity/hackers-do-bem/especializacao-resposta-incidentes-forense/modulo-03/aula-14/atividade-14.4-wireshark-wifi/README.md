@@ -322,7 +322,7 @@ Induction:Coherer
 
 The screenshot should make the key type and exact key string legible.
 
-[View Class Evidence PDF](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/especializacao-resposta-incidentes-forense/modulo-03/aula-14/evidences.pdf)
+[View Class Evidence PDF](../evidences.pdf)
 
 The required screenshot for Activity 14.4 is on page 4 of the consolidated PDF.
 

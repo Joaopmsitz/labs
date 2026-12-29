@@ -448,7 +448,7 @@ Replace `meunome` with the required student alias.
 
 The assignment instructs students to execute this command again whenever a new Linux terminal session is opened.
 
-[View Universal Class Evidence PDF](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/especializacao-resposta-incidentes-forense/modulo-02/aula-10/evidences.pdf)
+[View Universal Class Evidence PDF](../evidences.pdf)
 
 The PDF consolidates the screenshots submitted for the practical activities in Class 10.
 

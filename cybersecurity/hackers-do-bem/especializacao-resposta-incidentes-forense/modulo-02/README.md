@@ -56,11 +56,11 @@ This module covers practical activities involving security data collection, SIEM
 
 Evidence files are organized by class. Each PDF consolidates the screenshots and supporting material required for the corresponding practical activities.
 
-- [View Evidence — Class 06](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/especializacao-resposta-incidentes-forense/modulo-02/aula-06/evidences.pdf)
-- [View Evidence — Class 07](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/especializacao-resposta-incidentes-forense/modulo-02/aula-07/evidences.pdf)
-- [View Evidence — Class 08](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/especializacao-resposta-incidentes-forense/modulo-02/aula-08/evidences.pdf)
-- [View Evidence — Class 09](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/especializacao-resposta-incidentes-forense/modulo-02/aula-09/evidences.pdf)
-- [View Evidence — Class 10](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/especializacao-resposta-incidentes-forense/modulo-02/aula-10/evidences.pdf)
+- [View Evidence — Class 06](aula-06/evidences.pdf)
+- [View Evidence — Class 07](aula-07/evidences.pdf)
+- [View Evidence — Class 08](aula-08/evidences.pdf)
+- [View Evidence — Class 09](aula-09/evidences.pdf)
+- [View Evidence — Class 10](aula-10/evidences.pdf)
 
 ## Navigation
 

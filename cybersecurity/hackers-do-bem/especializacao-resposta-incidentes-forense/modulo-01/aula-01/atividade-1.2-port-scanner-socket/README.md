@@ -215,7 +215,7 @@ Port scanning must only be performed against systems for which appropriate autho
 
 ## 10. Evidence
 
-[View Universal Class Evidence PDF](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/especializacao-resposta-incidentes-forense/modulo-01/aula-01/evidences.pdf)
+[View Universal Class Evidence PDF](../evidences.pdf)
 
 Required screenshot: Step 3, showing the script execution and the reported port scan output.
 

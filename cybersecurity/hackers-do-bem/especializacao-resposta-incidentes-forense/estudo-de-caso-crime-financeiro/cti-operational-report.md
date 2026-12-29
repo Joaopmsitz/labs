@@ -266,7 +266,7 @@ The identified indicators can be used for endpoint isolation, threat hunting, do
 | Q4 — Infection Type | Written finding: Phishing |
 | Q5 — Operational CTI Report | This document |
 
-[View Consolidated Evidence](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/especializacao-resposta-incidentes-forense/estudo-de-caso-crime-financeiro/evidences.pdf)
+[View Consolidated Evidence](evidences.pdf)
 
 ## References
 

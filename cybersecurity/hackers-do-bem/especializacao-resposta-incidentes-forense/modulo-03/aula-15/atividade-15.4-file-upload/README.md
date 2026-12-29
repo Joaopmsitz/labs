@@ -500,7 +500,7 @@ The evidence should include the shell connection confirmation and, where visible
 
 The exact screenshot described in the supplied evidence summary corresponds to this step.
 
-[View Class Evidence PDF](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/especializacao-resposta-incidentes-forense/modulo-03/aula-15/evidences.pdf)
+[View Class Evidence PDF](../evidences.pdf)
 
 ## References
 

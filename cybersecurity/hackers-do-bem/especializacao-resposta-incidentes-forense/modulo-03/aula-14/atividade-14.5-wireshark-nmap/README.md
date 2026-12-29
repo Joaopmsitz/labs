@@ -311,7 +311,7 @@ The packet list should show the sequential scan pattern and support the recorded
 
 The exact IP addresses, destination port range, packet numbers, and TCP flag values should remain visible in the original evidence.
 
-[View Class Evidence PDF](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/especializacao-resposta-incidentes-forense/modulo-03/aula-14/evidences.pdf)
+[View Class Evidence PDF](../evidences.pdf)
 
 The required screenshot for Activity 14.5 is on page 5 of the consolidated PDF.
 

@@ -126,7 +126,7 @@ The CSV output makes the analysis results available for direct inspection in a t
 
 The screenshot must show the `icedid_csv` file in the terminal editor, highlighting the suspicious persistent connections from `10.1.18.101` to the C2 domain.
 
-- [View consolidated evidence](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/especializacao-resposta-incidentes-forense/modulo-02/aula-07/evidences.pdf)
+- [View consolidated evidence](../evidences.pdf)
 
 ## Technical Notes
 

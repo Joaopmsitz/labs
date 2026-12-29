@@ -147,7 +147,7 @@ The exact output is determined by the supplied image and the installed Sleuth Ki
 
 The screenshot must show the terminal under the personalized prompt and the output of the `fls` command, listing file names and directory paths recovered from `pendrive.dd`.
 
-- [View consolidated evidence](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/especializacao-resposta-incidentes-forense/modulo-02/aula-09/evidences.pdf)
+- [View consolidated evidence](../evidences.pdf)
 
 ## Technical Notes
 

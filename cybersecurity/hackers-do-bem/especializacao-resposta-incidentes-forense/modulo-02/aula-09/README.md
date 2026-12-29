@@ -91,7 +91,7 @@ A single PDF contains the screenshots required for Activities 9.3, 9.4, and 9.5.
 | 9.4 | Step 6 | Foremost command and the recovered JPG image displayed successfully. | 2 |
 | 9.5 | Step 6 | `resultado.txt` showing detected filesystem offsets, including sector 2048 and Ext2 filesystem information. | 3 |
 
-- [View consolidated evidence - evidences.pdf](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/especializacao-resposta-incidentes-forense/modulo-02/aula-09/evidences.pdf)
+- [View consolidated evidence - evidences.pdf](evidences.pdf)
 
 Activities 9.1 and 9.2 do not require screenshots for this practical submission.
 

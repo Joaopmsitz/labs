@@ -236,7 +236,7 @@ The activity information available for this class indicates that Activity 10.2 d
 
 The consolidated class evidence remains available here:
 
-[View Universal Class Evidence PDF](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/especializacao-resposta-incidentes-forense/modulo-02/aula-10/evidences.pdf)
+[View Universal Class Evidence PDF](../evidences.pdf)
 
 ## References
 

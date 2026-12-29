@@ -62,7 +62,7 @@ The activities primarily use browser-based security tools and online analysis pl
 
 The original practical assignment consolidates the required evidence into a single PDF document.
 
-[View Universal Class Evidence PDF](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/especializacao-resposta-incidentes-forense/modulo-01/aula-04/evidences.pdf)
+[View Universal Class Evidence PDF](evidences.pdf)
 
 | Activity | Required Screenshot |
 |---|---|

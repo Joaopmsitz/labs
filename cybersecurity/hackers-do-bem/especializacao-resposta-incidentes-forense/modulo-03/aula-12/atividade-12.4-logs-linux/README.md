@@ -514,7 +514,7 @@ The screenshot should show the command and its resulting output under the person
 
 **Evidence discrepancy to verify:** the supplied description of Print 4 mentions `tail auth.log`, which appears in Steps 2 and 5. The assignment instructions specifically request Step 6, which is the `.bash_history` output. Confirm that page 4 of the PDF contains the Step 6 evidence; otherwise, the submitted print may not satisfy the stated requirement.
 
-[View Universal Class Evidence PDF](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/especializacao-resposta-incidentes-forense/modulo-03/aula-12/evidences.pdf)
+[View Universal Class Evidence PDF](../evidences.pdf)
 
 The required screenshot for Activity 12.4 is on page 4 of the consolidated PDF.
 

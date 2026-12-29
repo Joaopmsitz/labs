@@ -264,7 +264,7 @@ The evidence should show:
 
 The password should be obscured in any additional public screenshot or documentation.
 
-[View Class Evidence PDF](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/especializacao-resposta-incidentes-forense/modulo-03/aula-14/evidences.pdf)
+[View Class Evidence PDF](../evidences.pdf)
 
 The required screenshot for Activity 14.3 is on page 3 of the consolidated PDF.
 

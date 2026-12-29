@@ -442,7 +442,7 @@ user2:$1$user2$hgMHLsJ/oLcBtWwwTwVtq1/:0:0:/root/root:/bin/bash
 
 The screenshot should make the UID and GID values visible.
 
-[View Universal Class Evidence PDF](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/especializacao-resposta-incidentes-forense/modulo-03/aula-12/evidences.pdf)
+[View Universal Class Evidence PDF](../evidences.pdf)
 
 The required screenshot for Activity 12.3 is on page 3 of the consolidated PDF.
 

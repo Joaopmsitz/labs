@@ -169,7 +169,7 @@ Directory enumeration and port scanning can generate significant traffic and mus
 
 ## 10. Evidence
 
-[View Universal Class Evidence PDF](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/especializacao-resposta-incidentes-forense/modulo-01/aula-01/evidences.pdf)
+[View Universal Class Evidence PDF](../evidences.pdf)
 
 Required screenshot: Step 2, showing the SSL information command and its output.
 

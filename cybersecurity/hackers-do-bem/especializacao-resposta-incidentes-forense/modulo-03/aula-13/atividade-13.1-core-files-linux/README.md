@@ -687,7 +687,7 @@ ls -la
 
 The output should show the `core` file.
 
-[View Universal Class Evidence PDF](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/especializacao-resposta-incidentes-forense/modulo-03/aula-13/evidences.pdf)
+[View Universal Class Evidence PDF](../evidences.pdf)
 
 The required screenshot for Activity 13.1 is on page 1 of the consolidated PDF.
 

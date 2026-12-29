@@ -359,7 +359,7 @@ These paths are preserved as presented in their respective parts of the training
 
 ## 10. Evidence
 
-[View Universal Class Evidence PDF](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/especializacao-resposta-incidentes-forense/modulo-01/aula-03/evidences.pdf)
+[View Universal Class Evidence PDF](../evidences.pdf)
 
 The required screenshot corresponds to Step 6. The original assignment requires both capture and download operations to be performed, but allows the screenshot to show either:
 

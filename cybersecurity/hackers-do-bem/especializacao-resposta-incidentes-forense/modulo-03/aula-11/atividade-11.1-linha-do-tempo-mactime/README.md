@@ -273,7 +273,7 @@ The screenshot should demonstrate:
 - The chronological filesystem activity.
 - The relevant records from May 2010.
 
-[View Universal Class Evidence PDF](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/especializacao-resposta-incidentes-forense/modulo-03/aula-11/evidences.pdf)
+[View Universal Class Evidence PDF](../evidences.pdf)
 
 The required screenshot for Activity 11.1 is on page 1 of the consolidated PDF.
 

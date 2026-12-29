@@ -145,7 +145,7 @@ The evidence must show:
 - The recovery output.
 - The extracted image `00000019.jpg` successfully displayed.
 
-- [View consolidated evidence](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/especializacao-resposta-incidentes-forense/modulo-02/aula-09/evidences.pdf)
+- [View consolidated evidence](../evidences.pdf)
 
 ## Technical Notes
 

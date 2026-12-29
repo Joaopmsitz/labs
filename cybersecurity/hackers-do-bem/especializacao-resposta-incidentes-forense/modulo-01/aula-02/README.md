@@ -60,7 +60,7 @@ The activities used Splunk Enterprise running on the `forenseLinux` virtual mach
 
 The original practical assignment consolidates the required evidence into a single PDF document.
 
-[View Universal Class Evidence PDF](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/especializacao-resposta-incidentes-forense/modulo-01/aula-02/evidences.pdf)
+[View Universal Class Evidence PDF](evidences.pdf)
 
 The universal class evidence PDF consolidates the screenshots documenting the Splunk searches, alert configuration, dashboard, and investigation results.
 

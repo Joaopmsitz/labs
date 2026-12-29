@@ -61,7 +61,7 @@ The `intel.log` file contains a record indicating that the configured IP address
 
 The text editor must display the contents of `intel.log`, showing the positive IP indicator match.
 
-- [View consolidated evidence](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/especializacao-resposta-incidentes-forense/modulo-02/aula-07/evidences.pdf)
+- [View consolidated evidence](../evidences.pdf)
 
 ## Technical Notes
 

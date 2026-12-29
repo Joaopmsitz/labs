@@ -56,11 +56,11 @@ This module covers practical activities involving computer forensic investigatio
 
 Evidence files are organized by class. Each PDF consolidates the screenshots and supporting material required for the corresponding practical activities.
 
-- [View Evidence — Class 11](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/especializacao-resposta-incidentes-forense/modulo-03/aula-11/evidences.pdf)
-- [View Evidence — Class 12](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/especializacao-resposta-incidentes-forense/modulo-03/aula-12/evidences.pdf)
-- [View Evidence — Class 13](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/especializacao-resposta-incidentes-forense/modulo-03/aula-13/evidences.pdf)
-- [View Evidence — Class 14](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/especializacao-resposta-incidentes-forense/modulo-03/aula-14/evidences.pdf)
-- [View Evidence — Class 15](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/especializacao-resposta-incidentes-forense/modulo-03/aula-15/evidences.pdf)
+- [View Evidence — Class 11](aula-11/evidences.pdf)
+- [View Evidence — Class 12](aula-12/evidences.pdf)
+- [View Evidence — Class 13](aula-13/evidences.pdf)
+- [View Evidence — Class 14](aula-14/evidences.pdf)
+- [View Evidence — Class 15](aula-15/evidences.pdf)
 
 ## Navigation
 

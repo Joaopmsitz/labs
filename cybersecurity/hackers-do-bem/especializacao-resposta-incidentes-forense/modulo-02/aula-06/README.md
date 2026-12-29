@@ -65,7 +65,7 @@ The activities use the `forenseLinux` virtual machine provided by the training e
 
 | Document | Activities Covered | Description |
 |---|---|---|
-| [evidences.pdf](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/especializacao-resposta-incidentes-forense/modulo-02/aula-06/evidences.pdf) | 6.1-6.5 | Consolidated evidence document containing the screenshots required for all five practical activities. |
+| [evidences.pdf](evidences.pdf) | 6.1-6.5 | Consolidated evidence document containing the screenshots required for all five practical activities. |
 
 All required screenshots for activities 6.1 through 6.5 are organized in this single class-level PDF.
 

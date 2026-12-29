@@ -278,7 +278,7 @@ anarc
 
 The terminal output should demonstrate that the recovered password belongs to the `radicals.zip` archive.
 
-[View Universal Class Evidence PDF](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/especializacao-resposta-incidentes-forense/modulo-03/aula-11/evidences.pdf)
+[View Universal Class Evidence PDF](../evidences.pdf)
 
 The required screenshot for Activity 11.4 is on page 4 of the consolidated PDF.
 

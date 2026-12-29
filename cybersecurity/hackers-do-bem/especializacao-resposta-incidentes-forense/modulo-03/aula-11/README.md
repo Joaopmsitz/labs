@@ -77,7 +77,7 @@ A single PDF contains the screenshots required for all five practical activities
 | 11.4 | fcrackzip execution showing the recovered ZIP password `anarc`. | 4 |
 | 11.5 | Steghide extraction from `fun.jpg` and the contents of the recovered `festa.txt` file. | 5 |
 
-- [View consolidated evidence - evidences.pdf](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/especializacao-resposta-incidentes-forense/modulo-03/aula-11/evidences.pdf)
+- [View consolidated evidence - evidences.pdf](evidences.pdf)
 
 The PDF is stored at the class level and consolidates the five required screenshots.
 

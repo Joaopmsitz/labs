@@ -184,7 +184,7 @@ The visual evidence requested for the activity is included in the PDF for Classe
 
 The relevant screenshot shows the `diff` command after `Texto_copia.txt` was modified, demonstrating the difference between the original file and its copy.
 
-[View Evidence — Classes 01–02](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/fundamental/modulo-01/aula-01-02/evidencias.pdf)
+[View Evidence — Classes 01–02](../evidencias.pdf)
 
 ---
 

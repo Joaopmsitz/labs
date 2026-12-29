@@ -212,7 +212,7 @@ No full Nmap output was preserved in the available student notes, so scan-specif
 
 ## 10. Evidence
 
-[View Universal Class Evidence PDF](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/especializacao-resposta-incidentes-forense/modulo-01/aula-01/evidences.pdf)
+[View Universal Class Evidence PDF](../evidences.pdf)
 
 Required screenshot: Step 3, showing the Nmap command and its output.
 

@@ -119,7 +119,7 @@ The Zeek Intelligence Framework is configured to load both domain and IP indicat
 
 The screenshot must show `zeek_intel.txt` populated with the initial Pegasus-related domain indicators, with fields separated by literal TAB characters.
 
-- [View consolidated evidence](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/especializacao-resposta-incidentes-forense/modulo-02/aula-07/evidences.pdf)
+- [View consolidated evidence](../evidences.pdf)
 
 ## Technical Notes
 

@@ -216,7 +216,7 @@ The Team Cymru integration uses file hash information to query its Malware Hash 
 
 ## 9. Evidence
 
-[View Universal Class Evidence PDF](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/especializacao-resposta-incidentes-forense/modulo-01/aula-03/evidences.pdf)
+[View Universal Class Evidence PDF](../evidences.pdf)
 
 The required screenshot corresponds to Step 2 of the original assignment and documents the edited `local.zeek` configuration containing the `@load hash_sha256` directive.
 

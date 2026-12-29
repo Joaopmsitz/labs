@@ -345,7 +345,7 @@ The evidence description requires information about:
 
 The actual plugin name and output values should be read from the original screenshot.
 
-[View Universal Class Evidence PDF](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/especializacao-resposta-incidentes-forense/modulo-03/aula-13/evidences.pdf)
+[View Universal Class Evidence PDF](../evidences.pdf)
 
 The required screenshot for Activity 13.5 is on page 5 of the consolidated PDF.
 

@@ -17,7 +17,7 @@
 
 ### Completion Evidence
 
-![LetsDefend Phishing Email challenge completion screenshot](https://raw.githubusercontent.com/Joaopmsitz/cybersecurity-labs/main/letsdefend/challenges/evidence/phishing-email-completion.png)
+![LetsDefend Phishing Email challenge completion screenshot](evidence/phishing-email-completion.png)
 
 ## 2. Lab Objective and Scope
 

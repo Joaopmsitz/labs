@@ -70,13 +70,13 @@ Using managed object storage eliminates the need to maintain a traditional web s
 
 Initial architecture diagram presented during the SimuLearn solution design stage.
 
-![Initial architecture](https://raw.githubusercontent.com/Joaopmsitz/cloud-labs/main/aws/simulearn-generative-ai-architect/labs/01-cloud-computing-fundamentals/images/01-initial-architecture.png)
+![Initial architecture](images/01-initial-architecture.png)
 
 ### 2. Amazon S3 Solution Architecture
 
 Architecture diagram showing Amazon S3 as the selected service for static website hosting.
 
-![Amazon S3 architecture](https://raw.githubusercontent.com/Joaopmsitz/cloud-labs/main/aws/simulearn-generative-ai-architect/labs/01-cloud-computing-fundamentals/images/02-s3-solution-architecture.png)
+![Amazon S3 architecture](images/02-s3-solution-architecture.png)
 
 ## Implementation
 
@@ -106,7 +106,7 @@ The website configuration was adjusted as required by the exercise.
 
 The screenshot below documents the bucket and its uploaded objects during the practical implementation.
 
-![Amazon S3 bucket objects](https://raw.githubusercontent.com/Joaopmsitz/cloud-labs/main/aws/simulearn-generative-ai-architect/labs/01-cloud-computing-fundamentals/images/03-s3-bucket-objects.png)
+![Amazon S3 bucket objects](images/03-s3-bucket-objects.png)
 
 ## Validation
 

@@ -65,13 +65,13 @@ Provides persistent block storage optimized for EC2 workloads. Standard EBS volu
 
 Initial solution diagram presented during the SimuLearn architecture stage.
 
-![Initial architecture](https://raw.githubusercontent.com/Joaopmsitz/cloud-labs/main/aws/simulearn-generative-ai-architect/labs/02-cloud-first-steps/images/01-initial-architecture.png)
+![Initial architecture](images/01-initial-architecture.png)
 
 ### 2. EC2 and EBS Architecture
 
 Complete architecture diagram showing the computational modules and EBS volumes across the two Availability Zones.
 
-![EC2 and EBS architecture](https://raw.githubusercontent.com/Joaopmsitz/cloud-labs/main/aws/simulearn-generative-ai-architect/labs/02-cloud-first-steps/images/02-ec2-ebs-architecture.png)
+![EC2 and EBS architecture](images/02-ec2-ebs-architecture.png)
 
 ## Implementation
 
@@ -118,19 +118,19 @@ Both instances used the `t3.micro` instance type and were configured to display 
 
 The generated web page displayed the metadata of the first instance.
 
-![EC2 Instance A](https://raw.githubusercontent.com/Joaopmsitz/cloud-labs/main/aws/simulearn-generative-ai-architect/labs/02-cloud-first-steps/images/03-ec2-instance-a-us-east-1a.png)
+![EC2 Instance A](images/03-ec2-instance-a-us-east-1a.png)
 
 ### 5. EC2 Instance B — us-east-1b
 
 The second instance was deployed in a different Availability Zone and displayed its own metadata.
 
-![EC2 Instance B](https://raw.githubusercontent.com/Joaopmsitz/cloud-labs/main/aws/simulearn-generative-ai-architect/labs/02-cloud-first-steps/images/04-ec2-instance-b-us-east-1b.png)
+![EC2 Instance B](images/04-ec2-instance-b-us-east-1b.png)
 
 ### 6. Completed Solution Overview
 
 Final AWS SimuLearn architecture and completion overview showing the two computational modules and their respective EBS volumes.
 
-![Completed solution overview](https://raw.githubusercontent.com/Joaopmsitz/cloud-labs/main/aws/simulearn-generative-ai-architect/labs/02-cloud-first-steps/images/05-completed-solution-overview.png)
+![Completed solution overview](images/05-completed-solution-overview.png)
 
 ## Validation
 

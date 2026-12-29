@@ -16,7 +16,7 @@
 
 ### Completion Evidence
 
-![LetsDefend Investigate Web Attack challenge completion screenshot](https://raw.githubusercontent.com/Joaopmsitz/cybersecurity-labs/main/letsdefend/challenges/evidence/investigate-web-attack-completion.png)
+![LetsDefend Investigate Web Attack challenge completion screenshot](evidence/investigate-web-attack-completion.png)
 
 ## 2. Lab Objective and Scope
 

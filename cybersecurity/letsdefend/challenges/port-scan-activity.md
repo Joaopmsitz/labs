@@ -14,7 +14,7 @@
 
 ### Completion Evidence
 
-![LetsDefend Port Scan Activity completion screenshot](https://raw.githubusercontent.com/Joaopmsitz/cybersecurity-labs/main/letsdefend/challenges/evidence/port-scan-activity-completion.png)
+![LetsDefend Port Scan Activity completion screenshot](evidence/port-scan-activity-completion.png)
 
 ## 2. Lab Objective and Scope
 

@@ -19,7 +19,7 @@
 - **Badge:** Log Analysis With Sysmon
 - **Completed:** December 27, 2026
 
-![LetsDefend challenge completion certificate](https://raw.githubusercontent.com/Joaopmsitz/cybersecurity-labs/main/letsdefend/challenges/evidence/log-analysis-with-sysmon-completion.png)
+![LetsDefend challenge completion certificate](evidence/log-analysis-with-sysmon-completion.png)
 
 ## 2. Lab Objective and Scope
 
@@ -46,7 +46,7 @@ The investigation correlated timestamps, `ProcessGuid`, `ParentProcessGuid`, `Pr
 - **Analyzed artifact:** `Sysmon.evtx`
 - **Total events shown:** 757
 
-![Sysmon Event Viewer showing the Mimikatz file creation event](https://raw.githubusercontent.com/Joaopmsitz/cybersecurity-labs/main/letsdefend/challenges/evidence/log-analysis-with-sysmon-event-viewer.png)
+![Sysmon Event Viewer showing the Mimikatz file creation event](evidence/log-analysis-with-sysmon-event-viewer.png)
 
 ## 3. Investigation Workflow and Findings
 

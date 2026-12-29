@@ -18,7 +18,7 @@
 
 ### Completion Evidence
 
-![LetsDefend MSHTML challenge completion screenshot](https://raw.githubusercontent.com/Joaopmsitz/cybersecurity-labs/main/letsdefend/challenges/evidence/mshtml-completion.png)
+![LetsDefend MSHTML challenge completion screenshot](evidence/mshtml-completion.png)
 
 ## 2. Lab Objective and Scope
 

@@ -2,7 +2,7 @@
 
 > Cisco Networking Academy — CCNA 2: Switching, Routing, and Wireless Essentials (SRWE)
 
-![Initial activity view](https://raw.githubusercontent.com/Joaopmsitz/networking-labs/main/netacad/ccna-2-switching-routing-and-wireless-essentials/01-logical-and-physical-mode-exploration/images/PKT1.png)
+![Initial activity view](images/PKT1.png)
 
 ## Overview
 
@@ -66,13 +66,13 @@ Inspected the network topology in Logical mode and explored the physical layout 
 
 ## Logical Mode — Network Topology
 
-![Network topology in Logical mode](https://raw.githubusercontent.com/Joaopmsitz/networking-labs/main/netacad/ccna-2-switching-routing-and-wireless-essentials/01-logical-and-physical-mode-exploration/images/PKT2.png)
+![Network topology in Logical mode](images/PKT2.png)
 
 ## Completion Evidence — 100%
 
 The final screenshot records the completed activity and network in Physical mode.
 
-![Completed activity showing 100% and the Physical mode network](https://raw.githubusercontent.com/Joaopmsitz/networking-labs/main/netacad/ccna-2-switching-routing-and-wireless-essentials/01-logical-and-physical-mode-exploration/images/PKT3END.png)
+![Completed activity showing 100% and the Physical mode network](images/PKT3END.png)
 
 ## Status
 

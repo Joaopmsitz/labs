@@ -91,13 +91,13 @@ The SageMaker Studio notebook also demonstrates direct model invocation through 
 
 Initial architecture diagram presented during the SimuLearn solution design stage.
 
-![Initial architecture](https://raw.githubusercontent.com/Joaopmsitz/cloud-labs/main/aws/simulearn-generative-ai-architect/labs/03-introduction-to-generative-ai/images/01-initial-architecture.png)
+![Initial architecture](images/01-initial-architecture.png)
 
 ### 2. Complete Architecture
 
 Complete solution diagram showing the integration between Amazon S3, CloudFront, API Gateway, Lambda, Bedrock, and SageMaker Studio.
 
-![Complete architecture](https://raw.githubusercontent.com/Joaopmsitz/cloud-labs/main/aws/simulearn-generative-ai-architect/labs/03-introduction-to-generative-ai/images/02-complete-architecture.png)
+![Complete architecture](images/02-complete-architecture.png)
 
 ## Implementation
 
@@ -174,7 +174,7 @@ The AWS SimuLearn validation confirmed that the Lambda function was configured t
 
 Final architecture and completion evidence from AWS SimuLearn.
 
-![Completed solution overview](https://raw.githubusercontent.com/Joaopmsitz/cloud-labs/main/aws/simulearn-generative-ai-architect/labs/03-introduction-to-generative-ai/images/03-completed-solution-overview.png)
+![Completed solution overview](images/03-completed-solution-overview.png)
 
 ## Security Considerations
 

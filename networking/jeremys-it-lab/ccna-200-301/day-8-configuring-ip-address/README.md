@@ -1,6 +1,6 @@
 # Day 8 — Configuring IP Addresses
 
-![Initial Packet Tracer topology](https://raw.githubusercontent.com/Joaopmsitz/networking-labs/main/jeremys-it-lab/ccna-200-301/day-8-configuring-ip-address/images/1ccna.png)
+![Initial Packet Tracer topology](images/1ccna.png)
 
 Lab completed as part of **Jeremy's IT Lab — Free CCNA 200-301 Complete Course**.
 
@@ -85,7 +85,7 @@ copy running-config startup-config
 
 ## R1 Interface Configuration
 
-![R1 configuration](https://raw.githubusercontent.com/Joaopmsitz/networking-labs/main/jeremys-it-lab/ccna-200-301/day-8-configuring-ip-address/images/2ccna.png)
+![R1 configuration](images/2ccna.png)
 
 ## Connectivity Tests
 
@@ -98,7 +98,7 @@ ping 201.191.20.1
 
 The ping tests were used to verify end-to-end connectivity between the PCs on the three networks.
 
-![Ping tests to PC2 and PC3](https://raw.githubusercontent.com/Joaopmsitz/networking-labs/main/jeremys-it-lab/ccna-200-301/day-8-configuring-ip-address/images/3ccna.png)
+![Ping tests to PC2 and PC3](images/3ccna.png)
 
 ## Tool
 

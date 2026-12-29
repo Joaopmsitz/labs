@@ -25,7 +25,7 @@ The Azure subscription overview was captured during the final teardown of the **
 
 The screenshot documents the project teardown at subscription level. The displayed costs are not isolated to an individual lab or to Microsoft Defender, and the forecast is not a final invoice. The resource names in the cost breakdown were not legible in the original capture.
 
-<img width="1126" height="768" alt="Azure subscription overview captured during retirement of the Microsoft Sentinel SOC Lab V1 environment, showing subscription cost and cancellation status" src="https://raw.githubusercontent.com/Joaopmsitz/cloud-labs/main/azure/azure-sentinel-lab-v1/assets/azure-subscription-closure-redacted.png" />
+<img width="1126" height="768" alt="Azure subscription overview captured during retirement of the Microsoft Sentinel SOC Lab V1 environment, showing subscription cost and cancellation status" src="assets/azure-subscription-closure-redacted.png" />
 
 ## Labs
 

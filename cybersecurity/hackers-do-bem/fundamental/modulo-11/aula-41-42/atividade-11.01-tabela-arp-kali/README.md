@@ -147,7 +147,7 @@ The entry corresponding to the gateway `192.168.98.1` appeared in the ARP table 
 
 > Screenshot of Activity 11.01: the Kali Linux ARP table after accessing Google, showing the reappearance of the `192.168.98.1` entry and its associated MAC address on the `eth0` interface.
 
-[View Evidence — Classes 41–42](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/fundamental/modulo-11/aula-41-42/evidencias.pdf)
+[View Evidence — Classes 41–42](../evidencias.pdf)
 
 **Observation:** In this environment, `192.168.98.1` acts as the network gateway. To reach external destinations, traffic must be forwarded through this gateway, making its Layer 2 address association available again.
 

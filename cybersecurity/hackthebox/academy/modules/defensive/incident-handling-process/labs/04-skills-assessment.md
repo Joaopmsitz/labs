@@ -71,7 +71,7 @@ The investigation included identifying techniques associated with activities suc
 
 ## Evidence
 
-![Suspicious PowerShell Command](https://raw.githubusercontent.com/Joaopmsitz/cybersecurity-labs/main/hackthebox/academy/modules/defensive/incident-handling-process/images/lab-04-skills-assessment-powershell.png)
+![Suspicious PowerShell Command](../images/lab-04-skills-assessment-powershell.png)
 
 ## Key Findings
 

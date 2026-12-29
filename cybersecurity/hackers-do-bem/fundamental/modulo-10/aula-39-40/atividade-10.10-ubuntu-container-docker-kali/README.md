@@ -320,7 +320,7 @@ MeuContainer
 
 > Screenshot of Activity 10.10: execution of the `docker stop MeuContainer` command, confirming that the `MeuContainer` container was stopped.
 
-[View Evidence — Classes 39–40](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/fundamental/modulo-10/aula-39-40/evidencias.pdf)
+[View Evidence — Classes 39–40](../evidencias.pdf)
 
 ---
 

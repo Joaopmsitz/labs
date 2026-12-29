@@ -195,7 +195,7 @@ This shows that UDP traffic destined for the DNS port (`53`) is being redirected
 
 > Screenshot of Activity 11.08: the output of `iptables -t nat -L`, showing the DNAT rule in the `OUTPUT` chain that redirects UDP queries on port 53 to `127.0.0.1:53`.
 
-[**View Evidence — Module 11 / Classes 43–44**](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/fundamental/modulo-11/aula-43-44/evidencias.pdf)
+[**View Evidence — Module 11 / Classes 43–44**](../evidencias.pdf)
 
 ---
 

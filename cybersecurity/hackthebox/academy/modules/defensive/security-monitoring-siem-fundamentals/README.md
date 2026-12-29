@@ -1,4 +1,4 @@
-# <img src="https://raw.githubusercontent.com/Joaopmsitz/cybersecurity-labs/main/hackthebox/academy/modules/defensive/security-monitoring-siem-fundamentals/images/security-monitoring-siem-fundamentals.png" width="36" alt="Security Monitoring & SIEM Fundamentals"> Security Monitoring & SIEM Fundamentals
+# <img src="images/security-monitoring-siem-fundamentals.png" width="36" alt="Security Monitoring & SIEM Fundamentals"> Security Monitoring & SIEM Fundamentals
 
 > HTB Academy — SOC Analyst Job Role Path (CDSA)
 
@@ -63,7 +63,7 @@ It combines their telemetry with other log sources to help analysts identify eve
 ## Completion
 
 <a href="https://academy.hackthebox.com/achievement/badge/0fa90ed4-cc01-11f1-9524-0affe7dfeb45">
-  <img src="https://raw.githubusercontent.com/Joaopmsitz/cybersecurity-labs/main/hackthebox/academy/modules/defensive/security-monitoring-siem-fundamentals/images/htb-security-monitoring-siem-fundamentals-badge.png" width="120" alt="HTB Academy — Security Monitoring & SIEM Fundamentals Badge">
+  <img src="images/htb-security-monitoring-siem-fundamentals-badge.png" width="120" alt="HTB Academy — Security Monitoring & SIEM Fundamentals Badge">
 </a>
 
 **Completed:** 19 October 2026

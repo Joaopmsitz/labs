@@ -258,7 +258,7 @@ w32tm /query /status
 
 > Screenshot of Activity 12.02: the output of `w32tm /query /status` on Windows Server 2022, displaying the current Windows Time service status and parameters related to time synchronization.
 
-[**View Evidence — Module 12 / Classes 45–46**](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/fundamental/modulo-12/aula-45-46/evidencias.pdf)
+[**View Evidence — Module 12 / Classes 45–46**](../evidencias.pdf)
 
 ## 11. Completion
 

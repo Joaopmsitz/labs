@@ -104,7 +104,7 @@ In this mode, VirtualBox uses the language configured in the host operating syst
 
 > Screenshot of Activity 10.06: the Oracle VM VirtualBox language settings screen, showing the available languages and the selected Default option.
 
-[View Evidence — Classes 39–40](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/fundamental/modulo-10/aula-39-40/evidencias.pdf)
+[View Evidence — Classes 39–40](../evidencias.pdf)
 
 ## 7. Exploring Display Settings
 

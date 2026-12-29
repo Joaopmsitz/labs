@@ -167,7 +167,7 @@ ip link set docker0 up
 
 > Screenshot of Activity 11.03: restoration of the original MAC address of the `docker0` interface after the MAC cloning test, using the address `02:42:4c:36:59:3d` again.
 
-[View Evidence — Classes 41–42](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/fundamental/modulo-11/aula-41-42/evidencias.pdf)
+[View Evidence — Classes 41–42](../evidencias.pdf)
 
 > **Observation:** If the original MAC address differs on another machine, use the value recorded before the change rather than assuming it is `02:42:4c:36:59:3d`.
 

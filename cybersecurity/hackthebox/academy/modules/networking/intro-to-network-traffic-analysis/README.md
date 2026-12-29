@@ -1,4 +1,4 @@
-# <img src="https://raw.githubusercontent.com/Joaopmsitz/cybersecurity-labs/main/hackthebox/academy/modules/networking/intro-to-network-traffic-analysis/images/intro-to-network-traffic-analysis.jpg" width="36" alt="Intro to Network Traffic Analysis"> Intro to Network Traffic Analysis
+# <img src="images/intro-to-network-traffic-analysis.jpg" width="36" alt="Intro to Network Traffic Analysis"> Intro to Network Traffic Analysis
 
 > HTB Academy — Basic Toolset
 
@@ -48,7 +48,7 @@ Document the capture examined, filters used, notable packets, and conclusions su
 
 ## Completion
 
-<a href="https://academy.hackthebox.com/achievement/badge/20a2de44-dd2b-11f0-9254-bea50ffe6cb4"><img src="https://raw.githubusercontent.com/Joaopmsitz/cybersecurity-labs/main/hackthebox/academy/modules/networking/intro-to-network-traffic-analysis/images/htb-intro-to-network-traffic-analysis-badge.png" width="120" alt="HTB Academy — Lurk in the packets Badge"></a>
+<a href="https://academy.hackthebox.com/achievement/badge/20a2de44-dd2b-11f0-9254-bea50ffe6cb4"><img src="images/htb-intro-to-network-traffic-analysis-badge.png" width="120" alt="HTB Academy — Lurk in the packets Badge"></a>
 
 **Completed:** 19 December 2025
 

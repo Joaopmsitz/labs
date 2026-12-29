@@ -183,7 +183,7 @@ With this configuration, traffic on the interface is subject to the rate limit i
 
 > Screenshot of Activity 11.04: the TBF QDisc configuration on the `eth0` interface, using `rate 1mbit`, `burst 10kb`, and `latency 50ms` to limit the interface's transmission rate.
 
-[View Evidence — Classes 41–42](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/fundamental/modulo-11/aula-41-42/evidencias.pdf)
+[View Evidence — Classes 41–42](../evidencias.pdf)
 
 ## 9. Removing the Rate Limit
 

@@ -183,7 +183,7 @@ The required screenshot for this activity corresponds to Step 10, showing the Fi
 
 > Screenshot of Activity 12.01: the Filter Current Log window in Event Viewer, displaying the available filtering parameters for Application log events in Windows Server 2022.
 
-[**View Evidence — Module 12 / Classes 45–46**](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/fundamental/modulo-12/aula-45-46/evidencias.pdf)
+[**View Evidence — Module 12 / Classes 45–46**](../evidencias.pdf)
 
 ## 8. Completion
 

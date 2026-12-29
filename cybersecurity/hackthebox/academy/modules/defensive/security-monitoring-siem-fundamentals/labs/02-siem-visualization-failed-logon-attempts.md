@@ -50,7 +50,7 @@ These refinements reduce noise from computer accounts and unrelated events, maki
 
 ## Evidence
 
-![Kibana failed logon attempts dashboard](https://raw.githubusercontent.com/Joaopmsitz/cybersecurity-labs/main/hackthebox/academy/modules/defensive/security-monitoring-siem-fundamentals/images/lab-02-failed-logon-dashboard.png)
+![Kibana failed logon attempts dashboard](../images/lab-02-failed-logon-dashboard.png)
 
 ## Key Takeaways
 

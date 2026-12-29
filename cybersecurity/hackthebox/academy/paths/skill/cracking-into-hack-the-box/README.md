@@ -1,4 +1,4 @@
-# <img src="https://raw.githubusercontent.com/Joaopmsitz/cybersecurity-labs/main/hackthebox/academy/paths/skill/cracking-into-hack-the-box/images/cracking-into-hack-the-box.png" width="36" alt="Cracking into Hack the Box"> Cracking into Hack the Box
+# <img src="images/cracking-into-hack-the-box.png" width="36" alt="Cracking into Hack the Box"> Cracking into Hack the Box
 
 > HTB Academy — Skill Path
 
@@ -51,7 +51,7 @@ The modules help establish the terminology and habits needed to work through exe
 ## Completion
 
 <a href="https://academy.hackthebox.com/achievement/badge/e2a21f5e-d5ce-11f0-9254-bea50ffe6cb4">
-  <img src="https://raw.githubusercontent.com/Joaopmsitz/cybersecurity-labs/main/hackthebox/academy/paths/skill/cracking-into-hack-the-box/images/htb-cracking-into-hack-the-box-badge.png" width="120" alt="HTB Academy — Cracking into Hack the Box Badge">
+  <img src="images/htb-cracking-into-hack-the-box-badge.png" width="120" alt="HTB Academy — Cracking into Hack the Box Badge">
 </a>
 
 **Completed:** 10 December 2025

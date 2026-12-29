@@ -238,7 +238,7 @@ The screen should display the TLS packets identified in the capture and their av
 
 > Screenshot of Activity 12.05: the `capture.pcap` file open in Wireshark with the `tls` filter applied, displaying TLS connections and their versions, such as TLS 1.2 and/or TLS 1.3.
 
-[**View Evidence — Module 12 / Classes 45–46**](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/fundamental/modulo-12/aula-45-46/evidencias.pdf)
+[**View Evidence — Module 12 / Classes 45–46**](../evidencias.pdf)
 
 ## 13. Removing the Capture File
 

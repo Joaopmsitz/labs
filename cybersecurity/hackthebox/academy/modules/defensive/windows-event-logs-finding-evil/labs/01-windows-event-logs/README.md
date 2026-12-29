@@ -60,7 +60,7 @@ Replace `0xLOGON_ID` with the Logon ID observed during the investigation.
 
 Event Viewer XML filtering performed during the practical exercise.
 
-![Event Viewer — XML Filtering](https://raw.githubusercontent.com/Joaopmsitz/cybersecurity-labs/main/hackthebox/academy/modules/defensive/windows-event-logs-finding-evil/labs/01-windows-event-logs/images/event-viewer-xml-filter.png)
+![Event Viewer — XML Filtering](images/event-viewer-xml-filter.png)
 
 ## Key Takeaways
 

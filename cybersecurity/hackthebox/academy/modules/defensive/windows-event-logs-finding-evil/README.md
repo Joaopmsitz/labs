@@ -1,5 +1,5 @@
 
-# <img src="https://raw.githubusercontent.com/Joaopmsitz/cybersecurity-labs/main/hackthebox/academy/modules/defensive/windows-event-logs-finding-evil/images/windows-event-logs-finding-evil.png" width="36" alt="Windows Event Logs & Finding Evil"> Windows Event Logs & Finding Evil
+# <img src="images/windows-event-logs-finding-evil.png" width="36" alt="Windows Event Logs & Finding Evil"> Windows Event Logs & Finding Evil
 
 > HTB Academy — SOC Analyst Job Role Path (CDSA)
 
@@ -380,7 +380,7 @@ Original EVTX datasets and raw investigative outputs are retained locally and ex
 ## Completion
 
 <a href="https://academy.hackthebox.com/achievement/badge/435d5dca-d967-11f1-8591-0affe7dfeb45">
-  <img src="https://raw.githubusercontent.com/Joaopmsitz/cybersecurity-labs/main/hackthebox/academy/modules/defensive/windows-event-logs-finding-evil/images/htb-windows-event-logs-finding-evil-badge.png" width="120" alt="HTB Academy — Windows Event Logs &amp; Finding Evil Badge">
+  <img src="images/htb-windows-event-logs-finding-evil-badge.png" width="120" alt="HTB Academy — Windows Event Logs &amp; Finding Evil Badge">
 </a>
 
 **Completed:** 5 November 2026

@@ -1,4 +1,4 @@
-# <img src="https://raw.githubusercontent.com/Joaopmsitz/cybersecurity-labs/main/hackthebox/academy/modules/web/sqlmap-essentials/images/sqlmap-essentials.jpg" width="36" alt="SQLMap Essentials"> SQLMap Essentials
+# <img src="images/sqlmap-essentials.jpg" width="36" alt="SQLMap Essentials"> SQLMap Essentials
 
 > HTB Academy — Basic Toolset
 
@@ -39,7 +39,7 @@ Record the vulnerable parameter, evidence, database behavior, and the relevant e
 
 ## Completion
 
-<a href="https://academy.hackthebox.com/achievement/badge/a0a45ab8-b09a-11f1-82d1-bea50ffe6cb4"><img src="https://raw.githubusercontent.com/Joaopmsitz/cybersecurity-labs/main/hackthebox/academy/modules/web/sqlmap-essentials/images/htb-sqlmap-essentials-badge.png" width="120" alt="HTB Academy — JOIN the adventure Badge"></a>
+<a href="https://academy.hackthebox.com/achievement/badge/a0a45ab8-b09a-11f1-82d1-bea50ffe6cb4"><img src="images/htb-sqlmap-essentials-badge.png" width="120" alt="HTB Academy — JOIN the adventure Badge"></a>
 
 **Completed:** 15 September 2026
 

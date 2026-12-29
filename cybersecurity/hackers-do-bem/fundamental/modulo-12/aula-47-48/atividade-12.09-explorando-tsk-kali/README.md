@@ -204,7 +204,7 @@ The TSK tools were used to list filesystem structures and query inode-related in
 
 ## Evidence
 
-[**View Evidence — Module 12 / Classes 47–48**](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/fundamental/modulo-12/aula-47-48/evidencias.pdf)
+[**View Evidence — Module 12 / Classes 47–48**](../evidencias.pdf)
 
 **Required screenshot:** Step 5 — output of `ils /dev/nvme0n1p1 2`.
 

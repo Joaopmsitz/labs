@@ -13,4 +13,4 @@ Investigate a security alert related to Mimikatz and credential dumping using Th
 
 ## Evidence
 
-![TheHive Mimikatz Alert](https://raw.githubusercontent.com/Joaopmsitz/cybersecurity-labs/main/hackthebox/academy/modules/defensive/incident-handling-process/images/lab-01-thehive-mimikatz.png)
+![TheHive Mimikatz Alert](../images/lab-01-thehive-mimikatz.png)

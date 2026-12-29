@@ -28,8 +28,8 @@ This module covers practical networking and security activities involving ARP, n
 
 Evidence files are organized by class. Each PDF consolidates the screenshots and supporting material required for the corresponding practical activities.
 
-- [View Evidence — Class 41–42](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/fundamental/modulo-11/aula-41-42/evidencias.pdf)
-- [View Evidence — Class 43–44](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/fundamental/modulo-11/aula-43-44/evidencias.pdf)
+- [View Evidence — Class 41–42](aula-41-42/evidencias.pdf)
+- [View Evidence — Class 43–44](aula-43-44/evidencias.pdf)
 
 ---
 

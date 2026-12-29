@@ -1,4 +1,4 @@
-# <img src="https://raw.githubusercontent.com/Joaopmsitz/cybersecurity-labs/main/hackthebox/academy/modules/web/javascript-deobfuscation/images/javascript-deobfuscation.jpg" width="36" alt="JavaScript Deobfuscation"> JavaScript Deobfuscation
+# <img src="images/javascript-deobfuscation.jpg" width="36" alt="JavaScript Deobfuscation"> JavaScript Deobfuscation
 
 > HTB Academy — Cracking into Hack the Box
 
@@ -42,7 +42,7 @@ Add exercise-specific examples, findings, and screenshots as you document the Ac
 
 ## Completion
 
-<a href="https://academy.hackthebox.com/achievement/badge/74fa947a-cfb3-11f0-9254-bea50ffe6cb4"><img src="https://raw.githubusercontent.com/Joaopmsitz/cybersecurity-labs/main/hackthebox/academy/modules/web/javascript-deobfuscation/images/htb-javascript-deobfuscation-badge.png" width="120" alt="HTB Academy — Playing with the mess Badge"></a>
+<a href="https://academy.hackthebox.com/achievement/badge/74fa947a-cfb3-11f0-9254-bea50ffe6cb4"><img src="images/htb-javascript-deobfuscation-badge.png" width="120" alt="HTB Academy — Playing with the mess Badge"></a>
 
 **Completed:** 2 December 2025
 

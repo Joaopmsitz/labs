@@ -1,4 +1,4 @@
-# <img src="https://raw.githubusercontent.com/Joaopmsitz/cybersecurity-labs/main/hackthebox/academy/modules/web/using-web-proxies/images/using-web-proxies.jpg" width="36" alt="Using Web Proxies"> Using Web Proxies
+# <img src="images/using-web-proxies.jpg" width="36" alt="Using Web Proxies"> Using Web Proxies
 
 > HTB Academy — Basic Toolset
 
@@ -41,7 +41,7 @@ Record the request, the modification made, the resulting response, and what the 
 
 ## Completion
 
-<a href="https://academy.hackthebox.com/achievement/badge/c6b43d4e-b93d-11f1-9524-0affe7dfeb45"><img src="https://raw.githubusercontent.com/Joaopmsitz/cybersecurity-labs/main/hackthebox/academy/modules/web/using-web-proxies/images/htb-using-web-proxies-badge.png" width="120" alt="HTB Academy — Dive into requests Badge"></a>
+<a href="https://academy.hackthebox.com/achievement/badge/c6b43d4e-b93d-11f1-9524-0affe7dfeb45"><img src="images/htb-using-web-proxies-badge.png" width="120" alt="HTB Academy — Dive into requests Badge"></a>
 
 **Completed:** 26 September 2026
 

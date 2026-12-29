@@ -211,7 +211,7 @@ The connection was successfully established using the second IP address configur
 
 > Screenshot of Activity 11.02: a successful SSH connection using the address `192.168.98.42`, demonstrating that the alias configured on the `eth0` interface can be used to access the SSH service.
 
-[View Evidence — Classes 41–42](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/fundamental/modulo-11/aula-41-42/evidencias.pdf)
+[View Evidence — Classes 41–42](../evidencias.pdf)
 
 ## 9. Removing the Aliases
 

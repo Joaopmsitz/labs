@@ -28,8 +28,8 @@ This module covers practical activities involving Windows event logs, time synch
 
 Evidence files are organized by class. Each PDF consolidates the screenshots and supporting material required for the corresponding practical activities.
 
-- [View Evidence — Class 45–46](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/fundamental/modulo-12/aula-45-46/evidencias.pdf)
-- [View Evidence — Class 47–48](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/fundamental/modulo-12/aula-47-48/evidencias.pdf)
+- [View Evidence — Class 45–46](aula-45-46/evidencias.pdf)
+- [View Evidence — Class 47–48](aula-47-48/evidencias.pdf)
 
 ---
 

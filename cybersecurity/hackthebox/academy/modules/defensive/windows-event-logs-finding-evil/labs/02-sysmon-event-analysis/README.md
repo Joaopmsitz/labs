@@ -96,7 +96,7 @@ Select-Object TimeCreated, Id, Message
 
 The screenshot records the visible result of a controlled DLL-loading experiment performed in the Windows environment.
 
-![DLL Loading Demonstration](https://raw.githubusercontent.com/Joaopmsitz/cybersecurity-labs/main/hackthebox/academy/modules/defensive/windows-event-logs-finding-evil/labs/02-sysmon-event-analysis/images/evidence-01.png)
+![DLL Loading Demonstration](images/evidence-01.png)
 
 ## Key Takeaways
 

@@ -141,7 +141,7 @@ The Boot section allows users to review and configure different mechanisms and s
 
 > Screenshot of Activity 10.08: the Boot screen of the simulated UEFI/BIOS for the Lenovo Slim Pro 9 16IRP8 (83C0), displaying settings related to the boot process.
 
-[View Evidence — Classes 39–40](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/fundamental/modulo-10/aula-39-40/evidencias.pdf)
+[View Evidence — Classes 39–40](../evidencias.pdf)
 
 ## 8. Exiting the Simulated UEFI/BIOS
 

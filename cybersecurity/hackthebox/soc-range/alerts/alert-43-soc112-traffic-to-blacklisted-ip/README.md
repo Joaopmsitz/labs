@@ -12,7 +12,7 @@
 
 The SOC Range simulator recorded a score of **10/10**, a **100% success rate**, and an **8-minute investigation time**.
 
-![SOC112 completion proof showing the closed alert and simulator results](https://raw.githubusercontent.com/Joaopmsitz/cybersecurity-labs/main/hackthebox/soc-range/alerts/alert-43-soc112-traffic-to-blacklisted-ip/evidence/soc112-completion-proof.png)
+![SOC112 completion proof showing the closed alert and simulator results](evidence/soc112-completion-proof.png)
 
 ## Overview
 

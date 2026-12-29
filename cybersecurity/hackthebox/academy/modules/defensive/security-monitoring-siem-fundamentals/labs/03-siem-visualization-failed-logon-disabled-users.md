@@ -34,7 +34,7 @@ event.code:4625 AND winlog.event_data.SubStatus:0xC0000072
 Inspecting the configured query helps explain which events are included in a visualization without relying solely on the dashboard's displayed results.
 
 ### Visualization Panel
-![Kibana disabled-user visualization panel](https://raw.githubusercontent.com/Joaopmsitz/cybersecurity-labs/main/hackthebox/academy/modules/defensive/security-monitoring-siem-fundamentals/images/lab-03-disabled-users-panel.png)
+![Kibana disabled-user visualization panel](../images/lab-03-disabled-users-panel.png)
 
 ## Key Takeaways
 

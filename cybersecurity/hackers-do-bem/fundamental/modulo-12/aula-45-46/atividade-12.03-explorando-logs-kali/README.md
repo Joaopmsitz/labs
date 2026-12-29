@@ -293,7 +293,7 @@ The required screenshot for this activity corresponds to **Step 10**, showing th
 
 > Screenshot of Activity 12.03: the `Security` section of the GNOME `Logs` application on Kali Linux, displaying records related to system security.
 
-[**View Evidence — Module 12 / Classes 45–46**](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/fundamental/modulo-12/aula-45-46/evidencias.pdf)
+[**View Evidence — Module 12 / Classes 45–46**](../evidencias.pdf)
 
 ---
 

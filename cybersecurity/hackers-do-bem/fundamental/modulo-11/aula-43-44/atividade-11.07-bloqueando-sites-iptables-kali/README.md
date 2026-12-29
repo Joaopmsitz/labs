@@ -167,7 +167,7 @@ This shows that a rule was added to discard packets matching the source address 
 
 > Screenshot of Activity 11.07: the `iptables` rule listing, showing the `DROP` rule added to the `INPUT` chain to block traffic associated with the `globo.com.br` domain.
 
-[View Evidence — Classes 43–44](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/fundamental/modulo-11/aula-43-44/evidencias.pdf)
+[View Evidence — Classes 43–44](../evidencias.pdf)
 
 ## 6. Testing Website Access Again
 

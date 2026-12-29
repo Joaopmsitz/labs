@@ -231,7 +231,7 @@ The Main Mode section allows users to review information related to these negoti
 
 > Screenshot of Activity 11.06: the Security Associations → Main Mode monitoring screen in Windows Server 2022 Firewall, displaying information related to security negotiations performed by IKE.
 
-[View Evidence — Classes 43–44](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/fundamental/modulo-11/aula-43-44/evidencias.pdf)
+[View Evidence — Classes 43–44](../evidencias.pdf)
 
 > **Observation:** Depending on the lab environment, the list of associations may be empty if no IPsec negotiation is active. The objective of this step is to display the screen requested by the lab instructions.
 

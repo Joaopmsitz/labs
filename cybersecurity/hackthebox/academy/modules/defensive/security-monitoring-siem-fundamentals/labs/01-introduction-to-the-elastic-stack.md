@@ -44,7 +44,7 @@ The investigation required examining the event fields to distinguish the affecte
 
 ## Evidence
 
-![Kibana failed logon query](https://raw.githubusercontent.com/Joaopmsitz/cybersecurity-labs/main/hackthebox/academy/modules/defensive/security-monitoring-siem-fundamentals/images/lab-01-kibana-failed-logon-query.png)
+![Kibana failed logon query](../images/lab-01-kibana-failed-logon-query.png)
 
 ## Key Takeaways
 

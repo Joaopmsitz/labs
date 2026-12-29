@@ -140,7 +140,7 @@ The virtual machine was then created in VirtualBox.
 
 > Screenshot of Activity 10.07: the newly created DebianNetinst virtual machine displayed in the left-hand pane of Oracle VM VirtualBox.
 
-[View Evidence — Classes 39–40](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/fundamental/modulo-10/aula-39-40/evidencias.pdf)
+[View Evidence — Classes 39–40](../evidencias.pdf)
 
 ## 9. Verifying the Created Virtual Machine
 

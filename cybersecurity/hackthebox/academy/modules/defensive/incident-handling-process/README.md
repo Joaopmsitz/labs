@@ -1,4 +1,4 @@
-# <img src="https://raw.githubusercontent.com/Joaopmsitz/cybersecurity-labs/main/hackthebox/academy/modules/defensive/incident-handling-process/images/incident-handling-process.png" width="36" alt="Incident Handling Process"> Incident Handling Process
+# <img src="images/incident-handling-process.png" width="36" alt="Incident Handling Process"> Incident Handling Process
 
 > HTB Academy — SOC Analyst Job Role Path (CDSA)
 
@@ -260,7 +260,7 @@ Lessons Learned
 ## Completion
 
 <a href="https://academy.hackthebox.com/achievement/badge/bf211f5d-c1b8-11f1-9524-0affe7dfeb45">
-  <img src="https://raw.githubusercontent.com/Joaopmsitz/cybersecurity-labs/main/hackthebox/academy/modules/defensive/incident-handling-process/images/htb-panoptic-badge.png" width="120" alt="HTB Academy — Panoptic Badge">
+  <img src="images/htb-panoptic-badge.png" width="120" alt="HTB Academy — Panoptic Badge">
 </a>
 
 **Completed:** 6 October 2026

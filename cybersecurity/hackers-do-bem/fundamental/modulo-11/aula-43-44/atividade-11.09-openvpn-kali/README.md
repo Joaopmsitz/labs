@@ -175,7 +175,7 @@ and associated the address with OVH infrastructure in Canada.
 
 > Screenshot of Activity 11.09: the IP lookup page after the OpenVPN connection was established, showing the public IP address and the location information associated with the VPN exit point.
 
-[**View Evidence — Module 11 / Classes 43–44**](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/fundamental/modulo-11/aula-43-44/evidencias.pdf)
+[**View Evidence — Module 11 / Classes 43–44**](../evidencias.pdf)
 
 ## 6. Terminating the VPN Connection
 

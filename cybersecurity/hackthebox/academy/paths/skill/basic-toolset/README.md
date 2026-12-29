@@ -1,4 +1,4 @@
-# <img src="https://raw.githubusercontent.com/Joaopmsitz/cybersecurity-labs/main/hackthebox/academy/paths/skill/basic-toolset/images/basic-toolset.png" width="36" alt="Basic Toolset"> Basic Toolset
+# <img src="images/basic-toolset.png" width="36" alt="Basic Toolset"> Basic Toolset
 
 > HTB Academy — Skill Path
 
@@ -57,7 +57,7 @@ The modules progress through network enumeration, authentication attacks, web ap
 ## Completion
 
 <a href="https://academy.hackthebox.com/achievement/badge/c6b823d4-b93d-11f1-9524-0affe7dfeb45">
-  <img src="https://raw.githubusercontent.com/Joaopmsitz/cybersecurity-labs/main/hackthebox/academy/paths/skill/basic-toolset/images/htb-basic-toolset-badge.png" width="120" alt="HTB Academy — Basic Toolset Badge">
+  <img src="images/htb-basic-toolset-badge.png" width="120" alt="HTB Academy — Basic Toolset Badge">
 </a>
 
 **Completed:** 26 September 2026

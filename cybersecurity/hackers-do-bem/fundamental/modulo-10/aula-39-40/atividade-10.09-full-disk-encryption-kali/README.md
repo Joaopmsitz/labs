@@ -299,7 +299,7 @@ The volume was accessed through the graphical environment by opening its corresp
 
 > Screenshot of Activity 10.09: the encrypted volume labeled `Volume de 193MB` displayed on the Kali Linux desktop and accessed through the Thunar file manager.
 
-[View Evidence — Classes 39–40](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/fundamental/modulo-10/aula-39-40/evidencias.pdf)
+[View Evidence — Classes 39–40](../evidencias.pdf)
 
 After capturing the evidence, Thunar and the terminal were closed.
 

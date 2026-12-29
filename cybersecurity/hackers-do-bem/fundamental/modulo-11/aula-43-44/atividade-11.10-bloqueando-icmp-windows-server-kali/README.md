@@ -230,7 +230,7 @@ This occurred because the ICMP echo-request packets were discarded by `iptables`
 
 > Screenshot of Activity 11.10: the result of `ping 192.168.98.40` executed on Windows Server 2022 after applying the `iptables` rule, showing 100% packet loss and no responses from Kali Linux.
 
-[**View Evidence — Module 11 / Classes 43–44**](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/fundamental/modulo-11/aula-43-44/evidencias.pdf)
+[**View Evidence — Module 11 / Classes 43–44**](../evidencias.pdf)
 
 ## 7. Removing the Blocking Rule
 

@@ -187,7 +187,7 @@ The required screenshot corresponds to **Step 11**, showing the **Follow TCP Str
 
 > Screenshot of Activity 12.04: the Wireshark `Follow TCP Stream` window after capturing HTTPS traffic, displaying stream contents that are not readable due to TLS encryption of the connection.
 
-[**View Evidence — Module 12 / Classes 45–46**](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/fundamental/modulo-12/aula-45-46/evidencias.pdf)
+[**View Evidence — Module 12 / Classes 45–46**](../evidencias.pdf)
 
 ---
 

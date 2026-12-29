@@ -161,7 +161,7 @@ No files were identified as infected by ClamAV during this scan.
 
 > Screenshot of Activity 10.04: the results of the recursive scan of the `/home` directory performed by ClamAV, including the `SCAN SUMMARY` with the number of files analyzed and the infection detection results.
 
-[View Evidence — Classes 37–38](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/fundamental/modulo-10/aula-37-38/evidencias.pdf)
+[View Evidence — Classes 37–38](../evidencias.pdf)
 
 ## 6. Analyzing the Scan Summary
 

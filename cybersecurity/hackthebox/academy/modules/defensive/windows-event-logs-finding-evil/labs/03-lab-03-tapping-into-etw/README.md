@@ -78,7 +78,7 @@ The `0x2038` keyword mask selects JIT, Interop, Loader and NGen telemetry.
 
 ## Evidence
 
-![SilkETW - ETW Event Collection](https://raw.githubusercontent.com/Joaopmsitz/cybersecurity-labs/main/hackthebox/academy/modules/defensive/windows-event-logs-finding-evil/labs/03-lab-03-tapping-into-etw/images/evidence-01-silketw-etw-event-collection.jpg)
+![SilkETW - ETW Event Collection](images/evidence-01-silketw-etw-event-collection.jpg)
 
 ## Key Takeaways
 

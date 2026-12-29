@@ -197,7 +197,7 @@ A speed test was performed again after the QoS policy was configured.
 
 > Screenshot of Activity 11.05: the speed test performed after creating the `Teste` QoS policy, showing the upload speed behavior after applying the configured traffic rate limit.
 
-[View Evidence — Classes 41–42](https://github.com/Joaopmsitz/cybersecurity-labs/blob/main/hackers-do-bem/fundamental/modulo-11/aula-41-42/evidencias.pdf)
+[View Evidence — Classes 41–42](../evidencias.pdf)
 
 ## 15. Removing the QoS Policy
 

@@ -42,7 +42,7 @@ The review focused on identifying behavior that might violate the organization's
 
 The screenshot captures the final three visualizations in the `SOC-Alerts` dashboard.
 
-![SOC-Alerts dashboard — visualizations 5, 6, and 7](https://raw.githubusercontent.com/Joaopmsitz/cybersecurity-labs/main/hackthebox/academy/modules/defensive/security-monitoring-siem-fundamentals/images/lab-04-skills-assessment-panels-5-7.png)
+![SOC-Alerts dashboard — visualizations 5, 6, and 7](../images/lab-04-skills-assessment-panels-5-7.png)
 
 ## Key Takeaways
 

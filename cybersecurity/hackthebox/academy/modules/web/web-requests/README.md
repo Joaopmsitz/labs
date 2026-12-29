@@ -1,4 +1,4 @@
-# <img src="https://raw.githubusercontent.com/Joaopmsitz/cybersecurity-labs/main/hackthebox/academy/modules/web/web-requests/images/web-requests.jpg" width="36" alt="Web Requests"> Web Requests
+# <img src="images/web-requests.jpg" width="36" alt="Web Requests"> Web Requests
 
 > HTB Academy — Cracking into Hack the Box
 
@@ -42,7 +42,7 @@ Add exercise-specific findings and screenshots as you document the Academy labs.
 
 ## Completion
 
-<a href="https://academy.hackthebox.com/achievement/badge/b81cf959-cf9a-11f0-9254-bea50ffe6cb4"><img src="https://raw.githubusercontent.com/Joaopmsitz/cybersecurity-labs/main/hackthebox/academy/modules/web/web-requests/images/htb-web-requests-badge.png" width="120" alt="HTB Academy — Your request is my demand Badge"></a>
+<a href="https://academy.hackthebox.com/achievement/badge/b81cf959-cf9a-11f0-9254-bea50ffe6cb4"><img src="images/htb-web-requests-badge.png" width="120" alt="HTB Academy — Your request is my demand Badge"></a>
 
 **Completed:** 2 December 2025
 

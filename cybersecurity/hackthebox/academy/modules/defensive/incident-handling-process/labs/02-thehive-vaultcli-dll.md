@@ -26,7 +26,7 @@ The investigation demonstrates how endpoint telemetry can provide useful context
 
 Evidence
 
-![TheHive VaultCli.dll Alert](https://raw.githubusercontent.com/Joaopmsitz/cybersecurity-labs/main/hackthebox/academy/modules/defensive/incident-handling-process/images/lab-02-thehive-vaultcli-rule-92153.png)
+![TheHive VaultCli.dll Alert](../images/lab-02-thehive-vaultcli-rule-92153.png)
 
 Key Takeaways
 Investigated a Wazuh alert through TheHive.

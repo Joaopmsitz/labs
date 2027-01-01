@@ -8,13 +8,41 @@ The activities are supplementary practical exercises supporting preparation for 
 
 ## Progress
 
-**Completed:** 0 / 27 labs
+**Completed:** 2 / 27 labs
+
+Labs 01 and 02 were previously completed in the Generative AI Architect SimuLearn path and are credited here by the platform.
 
 ## Labs
 
 | Lab | Description | Status |
 |---|---|---|
-| 01–27 | SimuLearn Solutions Architect simulations. | Not Started |
+| 01 — Cloud Computing Essentials | Improve reliability of a web page (S3 static hosting). | Completed |
+| 02 — Cloud First Steps | Increase reliability and availability of a stabilization system. | Completed |
+| 03 — Computing Solutions | Scale up EC2 compute and memory for a scheduling system. | Not Started |
+| 04 — Cloud Economics | Cost estimate for a scalable online store architecture. | Not Started |
+| 05 — Networking Concepts | VPC network architecture controlling internal/internet communication. | Not Started |
+| 06 — Databases in Practice | Managed relational database (RDS) with availability and less operational overhead. | Not Started |
+| 07 — First NoSQL Database | Scalable NoSQL database (DynamoDB) for viewer behavior data. | Not Started |
+| 08 — File Systems in the Cloud | Shared file system (EFS) across branch offices. | Not Started |
+| 09 — Auto-Healing and Scaling Applications | Auto Scaling group with auto-healing and capacity limits. | Not Started |
+| 10 — Highly Available Web Applications | Highly available web application across Availability Zones. | Not Started |
+| 11 — Serverless Foundations | Serverless feedback processing with Lambda. | Not Started |
+| 12 — Connecting VPCs | Connect separate VPCs (VPC peering). | Not Started |
+| 13 — Deploying RESTful APIs | REST API with API Gateway connecting frontend to backend. | Not Started |
+| 14 — API with Database | Scalable, cost-effective database behind an API. | Not Started |
+| 15 — Single-Page App | Troubleshoot S3, API Gateway, and Lambda integration. | Not Started |
+| 16 — DNS | Memorable domain name with Route 53. | Not Started |
+| 17 — Content Delivery Networks | Global content delivery with CloudFront. | Not Started |
+| 18 — Core Security Concepts | Least-privilege IAM access for support engineers. | Not Started |
+| 19 — Data Ingestion Methods | Cost-effective streaming data ingestion and querying. | Not Started |
+| 20 — Analyzing Network Traffic | Analyze VPC traffic (Flow Logs) and block problematic connections. | Not Started |
+| 21 — Backing Up Data | Backup plans for different applications (AWS Backup). | Not Started |
+| 22 — Automation with CloudFormation | Standardized infrastructure deployment with CloudFormation. | Not Started |
+| 23 — Resource Monitoring | Centralized monitoring and failure alerts (CloudWatch). | Not Started |
+| 24 — Cloud Infrastructure with Generative AI | AI-assisted infrastructure as code. | Not Started |
+| 25 — Resource Governance | Detect noncompliant resources and enforce standards (AWS Config). | Not Started |
+| 26 — Decoupling Applications | Decouple components to handle traffic spikes (SQS). | Not Started |
+| 27 — Container Services | Store and run Docker containers (ECR/ECS). | Not Started |
 
 ## Study Focus
 

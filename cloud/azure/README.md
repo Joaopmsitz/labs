@@ -2,13 +2,6 @@
 
 This section documents Microsoft Azure security labs, practical exercises, and certification preparation.
 
-## Certification Status
-
-| Certification | Status |
-|---|---|
-| Microsoft SC-900 — Security, Compliance, and Identity Fundamentals | Earned — 2026 |
-| Microsoft SC-200 — Security Operations Analyst | Earned — 2026 |
-
 ## Labs
 
 | Lab | Description | Status |

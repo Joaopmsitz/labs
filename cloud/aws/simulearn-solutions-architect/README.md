@@ -10,14 +10,14 @@ The activities are supplementary practical exercises supporting preparation for 
 
 **Completed:** 2 / 27 labs
 
-Labs 01 and 02 were previously completed in the Generative AI Architect SimuLearn path and are credited here by the platform.
+Labs 01 and 02 were previously completed in the Generative AI Architect SimuLearn path and are credited here by the platform. Their write-ups live in that path and are linked below.
 
 ## Labs
 
 | Lab | Description | Status |
 |---|---|---|
-| 01 — Cloud Computing Essentials | Improve reliability of a web page (S3 static hosting). | Completed |
-| 02 — Cloud First Steps | Increase reliability and availability of a stabilization system. | Completed |
+| [01 — Cloud Computing Essentials](../simulearn-generative-ai-architect/labs/01-cloud-computing-fundamentals/README.md) | Improve reliability of a web page (S3 static hosting). | Completed |
+| [02 — Cloud First Steps](../simulearn-generative-ai-architect/labs/02-cloud-first-steps/README.md) | Increase reliability and availability of a stabilization system. | Completed |
 | 03 — Computing Solutions | Scale up EC2 compute and memory for a scheduling system. | Not Started |
 | 04 — Cloud Economics | Cost estimate for a scalable online store architecture. | Not Started |
 | 05 — Networking Concepts | VPC network architecture controlling internal/internet communication. | Not Started |

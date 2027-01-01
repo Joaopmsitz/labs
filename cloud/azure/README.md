@@ -13,9 +13,10 @@ This section documents Microsoft Azure security labs, practical exercises, and c
 
 | Lab | Description | Status |
 |---|---|---|
-| [Microsoft Sentinel SOC Lab V1](./azure-sentinel-lab-v1/) | Practical Microsoft Sentinel and Log Analytics environment covering security monitoring, KQL, analytics rules, and incident investigation. | Completed and archived |
 | [SC-200 Official Labs](./official-certification-labs/sc-200/) | Official practical exercises supporting SC-200 preparation, covering Microsoft security operations and investigation workflows. | All six labs completed |
 | [SC-500 Labs](./official-certification-labs/sc-500/) | Practical study materials and exercises for future Microsoft security learning. | Not started |
+
+> The Microsoft Sentinel SOC environment built during SC-200 preparation lives in [soc-environments](https://github.com/Joaopmsitz/soc-environments), alongside the on-premises environment.
 
 ## Areas of Practice
 
